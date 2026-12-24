@@ -16,7 +16,7 @@
   <img src="https://www.gitskins.com/api/section/stack?username=tandlesanjana&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273616251%3Fv%3D4" alt="tandlesanjana stack visual" />
 </p>
 
-<a href="https://github.com/tandlesanjana/StyleAI">
+<a href="https://styleai-3778.ai.studio">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=tandlesanjana&i=0&r=StyleAI&mode=light&v=2026-11-11" />
     <img src="https://www.gitskins.com/api/section/aqua-card?username=tandlesanjana&i=0&r=StyleAI&mode=dark&v=2026-11-11" width="49%" alt="StyleAI: An AI-powered personal fashion styling assistant built with React, TypeScript and Gemini AI." />
