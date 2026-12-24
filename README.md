@@ -1,88 +1,133 @@
-<!-- Profile README | Tandle Sanjana -->
+<!--
+  GitHub Profile README | Tandle Sanjana
+  Palette: lavender • blush • powder blue • warm ivory
+-->
 
 <div align="center">
 
-# Tandle Sanjana
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:DDD0FF,50:F8D9E3,100:CDEAF4&text=Tandle%20Sanjana&fontColor=493B60&fontSize=42&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20ANALYTICS%20%7C%20SOFTWARE&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Tandle Sanjana — Data Science, Analytics and Software" />
 
-### Data Science • Analytics • Software
+<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA8DAA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://styleai-3778.ai.studio"><img src="https://img.shields.io/badge/StyleAI-Live%20Demo-8B78C6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="StyleAI live demo"/></a>
 
-**B.Tech CSE (Data Science) · MLRITM · 2027 · CGPA 8.92/10**
+<br/>
 
-I work on data-driven projects, interactive dashboards and AI-powered applications.
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=8066A8&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+improving." alt="Typing introduction" />
 
-[LinkedIn](https://www.linkedin.com/in/sanjana-tandle-8a3986294/) · [StyleAI Live Demo](https://styleai-3778.ai.studio) · [Email](mailto:tandlesanjana@gmail.com)
+**B.Tech CSE (Data Science) · MLRITM, Hyderabad · 2023–2027**  
+**CGPA: 8.92 / 10**
 
 </div>
 
 ---
 
-## About
+## 🌷 About me
 
-Computer Science and Engineering (Data Science) undergraduate at MLR Institute of Technology and Management, Hyderabad. Interested in turning data into useful insights and building practical technology solutions.
+I'm a Computer Science and Engineering (Data Science) undergraduate interested in **Data Analytics, Business Intelligence and building practical software**.
 
-My project experience includes dashboard development with Power BI, database management with Python and MySQL, and an AI-powered fashion styling application.
+I enjoy working with data, creating dashboards, organising information and turning ideas into useful applications. My academic projects have given me hands-on exposure to data cleaning, SQL queries, database management, visualisation and AI-powered application development.
 
-Currently exploring opportunities in **Data Analytics, Business Intelligence, Data Science and Software Development**.
+- 📊 Interested in data analysis, dashboard development and business insights.
+- 💻 Building with Python, SQL, Power BI and web technologies.
+- 🤝 Class Representative; contributor to the Cultural Club.
+- 🎓 Open to entry-level opportunities and paid internships in analytics, BI and related technology roles.
 
-## Technical skills
+## 🧰 Tech stack
 
-| Focus area | Technologies and tools |
+<div align="center">
+
+**Data & visualisation**
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=222222" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Tableau-1F4E79?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
+<img src="https://img.shields.io/badge/Power%20Query-5B8C5A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Power Query"/>
+
+**Programming & development**
+
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,react,typescript,vite,git,github&perline=10" alt="Python, Java, C, HTML, CSS, React, TypeScript, Vite, Git and GitHub"/>
+
+</div>
+
+## ✨ Featured projects
+
+### 📊 Netflix Content Analysis Dashboard
+**Power BI · Power Query**
+
+An interactive dashboard exploring **8,808 Netflix titles** — 6,131 movies and 2,676 TV shows.
+
+- Cleaned and transformed the dataset using Power Query.
+- Created five KPI cards and interactive filters for type, country, rating, release year and date added.
+- Focused on making catalogue information easier to explore.
+
+### 👗 [StyleAI — AI-Powered Fashion Styling Advisor](https://github.com/tandlesanjana/StyleAi)
+**React · TypeScript · Gemini API · Vite**
+
+An AI-assisted fashion styling application that generates personalised outfit suggestions.
+
+- Integrated Gemini AI for styling recommendations.
+- Built an interactive web experience with multiple style categories and user preferences.
+- [Explore the live application](https://styleai-3778.ai.studio).
+
+### 🧱 LEGO Minifigures Data Management & Analysis System
+**Python · MySQL**
+
+A data-driven application to manage and analyse LEGO Minifigures information.
+
+- Implemented CRUD operations and SQL-based data queries.
+- Worked on data cleaning, preprocessing and database organisation.
+- Designed UML diagrams and followed software development and testing practices.
+
+### 🎧 AI/ML-Enabled Adaptive Noise Cancellation for Defence Communication
+**Team Echo Shield · India–Japan Hackathon 2026**
+
+A team project exploring adaptive noise cancellation for defence communication.
+
+- Explored LMS/NLMS adaptive filtering approaches and signal-processing concepts.
+- **Recognition: India–Japan Hackathon 2026 finalist.**
+
+## 💼 Virtual internships & experience
+
+| Programme | Focus |
 |---|---|
-| Data & Business Intelligence | SQL, MySQL, Power BI, Tableau, Microsoft Excel |
-| Programming | Python, Java |
-| Web development | React, TypeScript, Vite |
-| Analytics workflow | Data cleaning, Power Query, exploratory data analysis, KPI reporting |
+| **Juniper Networks – Cloud & Automation Academy** · EduSkills | 10-week virtual internship covering networking fundamentals, protocols, cloud infrastructure and automation. |
+| **Java Full Stack Developer** · EduSkills / Ministry of Education | 10-week virtual internship focused on front-end and back-end development. |
+| **Deloitte Australia** · Forage | Data Analytics Job Simulation — Tableau dashboard development and Excel-based data analysis. |
+| **BCG** · Forage | Digital Transformation Job Simulation. |
 
-## Selected projects
+## 🏅 Certifications & highlights
 
-### [StyleAI — AI-powered personal fashion stylist](https://github.com/tandlesanjana/StyleAi)
-[Live application](https://styleai-3778.ai.studio)
+- **MePro Level 10** — Pearson
+- **Data Analytics Essentials** — Cisco
+- **EF SET English Certificate** — C2
+- **Programming with Python**
+- **Getting Started with Microsoft Excel** — Coursera
+- **C Programming** — Sanfoundry
+- **India–Japan Hackathon 2026** — Finalist, Team Echo Shield
+- **AINCAT** — All India Rank 1,560
 
-A web application for exploring outfit ideas and receiving AI-assisted fashion recommendations.
+## 🎓 Education
 
-- Integrated Google Gemini API for AI-powered styling features.
-- Built the application using React, TypeScript and Vite.
-- **Stack:** React · TypeScript · Vite · Tailwind CSS · Gemini API · Node.js · Express · SQLite
-
-### Netflix Content Analysis Dashboard
-An interactive Power BI dashboard analysing **8,808 Netflix titles** — 6,131 movies and 2,676 TV shows.
-
-- Built KPI cards to summarise catalogue information.
-- Used Power Query for data transformation.
-- Added filters for type, country, rating, release year and date added.
-- **Stack:** Power BI · Power Query
-
-### LEGO Minifigures Data Management & Analysis System
-A data management and analysis project focused on organising and querying LEGO minifigure data.
-
-- Used Python and MySQL for data management and analysis.
-- **Stack:** Python · MySQL
-
-### AI/ML-Enabled Adaptive Noise Cancellation for Defence Communication
-Team project developed as part of **Team Echo Shield** for the India–Japan Hackathon 2026.
-
-- Explored adaptive filtering approaches including LMS/NLMS.
-- **Recognition:** India–Japan Hackathon 2026 finalist.
-
-## Education
-
-**MLR Institute of Technology and Management (MLRITM), Hyderabad**  
-B.Tech, Computer Science and Engineering (Data Science) · 2023–2027  
-**CGPA: 8.92/10**
-
-## Certifications & recognition
-
-- India–Japan Hackathon 2026 — Finalist, Team Echo Shield
-- Deloitte Australia — Data Analytics Job Simulation (Forage)
-- BCG — Digital Transformation Job Simulation (Forage)
-- Cisco — Data Analytics Essentials
-- Microsoft Excel — Coursera
-- Programming with Python
+| Qualification | Institution | Result |
+|---|---|---:|
+| B.Tech, CSE (Data Science) · 2023–2027 | MLR Institute of Technology and Management, Hyderabad | **8.92 CGPA** |
+| Intermediate (MPC) · 2021–2023 | Sri Amogha Junior College, Hyderabad | **95.4%** |
+| SSC · 2021 | Gautami Vidya Dhamam, Hyderabad | **10.0 CGPA** |
 
 ---
 
 <div align="center">
 
-*Interested in data, thoughtful design and building useful technology.*
+### Let's connect 🌸
+
+I'm always happy to connect with people working in data, analytics and technology.
+
+<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:CDEAF4,50:F8D9E3,100:DDD0FF" width="100%" alt="Pastel footer"/>
 
 </div>
