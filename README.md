@@ -1,39 +1,98 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=tandlesanjana">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=tandlesanjana&mode=light&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/aqua-tank?username=tandlesanjana&mode=dark&v=2026-11-11" width="100%" alt="Sanjana's repositories as an aquarium" />
-  </picture>
-</a>
+<!-- Profile README for Tandle Sanjana -->
 
-<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=tandlesanjana&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-about?username=tandlesanjana&mode=dark&v=2026-11-11" width="100%" alt="About Sanjana: Product-minded developer" />
-</picture>
+# Tandle Sanjana
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=tandlesanjana&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273616251%3Fv%3D4" alt="tandlesanjana stack visual" />
-</p>
+### Data Science Student · Curious Builder · Creative Thinker
 
-<a href="https://styleai-3778.ai.studio">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=tandlesanjana&i=0&r=StyleAI&mode=light&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/aqua-card?username=tandlesanjana&i=0&r=StyleAI&mode=dark&v=2026-11-11" width="49%" alt="StyleAI: An AI-powered personal fashion styling assistant built with React, TypeScript and Gemini AI." />
-  </picture>
-</a>
-<a href="https://github.com/tandlesanjana/tandlesanjana">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=tandlesanjana&i=1&r=tandlesanjana&mode=light&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/aqua-card?username=tandlesanjana&i=1&r=tandlesanjana&mode=dark&v=2026-11-11" width="49%" alt="tandlesanjana: My personal GitHub profile" />
-  </picture>
-</a>
+*Turning ideas, data, and a little creativity into meaningful projects.*
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=tandlesanjana&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-log?username=tandlesanjana&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+[LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/tandlesanjana) · [StyleAI — Live App](https://styleai-3778.ai.studio)
 
-<a href="https://github.com/tandlesanjana">GitHub</a>
+</div>
 
-<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=footer&utm_content=tandlesanjana">GitSkins</a></sub>
+---
+
+## A little about me
+
+Hey! I'm Sanjana, a Computer Science and Engineering student specialising in **Data Science** at **MLR Institute of Technology and Management (MLRITM), Hyderabad**.
+
+I enjoy exploring how technology can solve practical problems — from understanding data and building dashboards to experimenting with AI-powered applications. I like learning by building, improving things through iteration, and bringing a creative perspective to technical work.
+
+- 🎓 B.Tech CSE (Data Science), 2023–2027
+- 📊 Interested in data analytics, business intelligence and data-driven problem solving
+- 🧩 Currently strengthening my foundations in SQL, Python and data visualisation
+- 🎨 Outside tech: dance, music, design, photography and DIY projects
+
+## What I work with
+
+**Data & visualisation**  
+SQL · MySQL · Power BI · Tableau · Microsoft Excel
+
+**Programming & development**  
+Python · Java · React · TypeScript
+
+**Exploring**  
+Data cleaning · Exploratory Data Analysis · KPI reporting · AI-powered applications
+
+## Selected projects
+
+### ✦ StyleAI — Your Personal AI Stylist
+
+An AI-powered fashion styling assistant that explores outfit ideas and personalised styling through an interactive web app.
+
+**Built with:** React, TypeScript, Vite, Tailwind CSS, Gemini API
+
+[Try the live app](https://styleai-3778.ai.studio) · [View source code](https://github.com/tandlesanjana/StyleAi)
+
+### ✦ Netflix Content Analysis Dashboard
+
+An interactive Power BI dashboard exploring Netflix's catalogue, with **8,808 titles** analysed — 6,131 movies and 2,676 TV shows.
+
+**Built with:** Power BI · Power Query
+
+Highlights include KPI cards and filters for content type, country, rating, release year and date added.
+
+### ✦ LEGO Minifigures Data Management & Analysis System
+
+A database-focused project for managing and analysing LEGO minifigure data.
+
+**Built with:** Python · MySQL
+
+### ✦ AI/ML-Enabled Adaptive Noise Cancellation for Defence Communication
+
+A team project developed for the India–Japan Hackathon 2026, exploring adaptive noise cancellation for communication environments.
+
+**Explored:** LMS/NLMS · signal processing · acoustic-state estimation · audio quality evaluation
+
+*Team Echo Shield — India–Japan Hackathon 2026 finalist.*
+
+## Education
+
+**MLR Institute of Technology and Management (MLRITM)** · Hyderabad  
+B.Tech, Computer Science and Engineering (Data Science)  
+2023–2027 · **CGPA: 8.92**
+
+## Highlights & certifications
+
+- **Finalist** — India–Japan Hackathon 2026
+- Deloitte Australia — Data Analytics Job Simulation (Forage)
+- BCG — Digital Transformation Job Simulation (Forage)
+- Cisco — Data Analytics Essentials
+- Microsoft Excel — Coursera
+- Programming with Python
+
+## A few things that describe me
+
+Curious by nature. Creative in how I approach things. Organised (with occasional perfectionist tendencies). Always learning, building and figuring out what's next.
+
+---
+
+<div align="center">
+
+**Thanks for stopping by!**
+
+*Let's connect, collaborate, and keep learning.*
+
+</div>
