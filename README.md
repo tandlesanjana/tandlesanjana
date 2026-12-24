@@ -1,73 +1,76 @@
-<!-- Tandle Sanjana | GitHub Profile -->
+<!-- Profile README | Tandle Sanjana -->
 
 <div align="center">
 
 # Tandle Sanjana
 
-**B.Tech CSE (Data Science) | MLRITM | Class of 2027**
+### Data Science • Analytics • Software
 
-Interested in **Data Analytics, Business Intelligence and AI-powered applications**
+**B.Tech CSE (Data Science) · MLRITM · 2027 · CGPA 8.92/10**
 
-[GitHub](https://github.com/tandlesanjana) · [StyleAI Live Demo](https://styleai-3778.ai.studio)
+I work on data-driven projects, interactive dashboards and AI-powered applications.
+
+[LinkedIn](https://www.linkedin.com/in/sanjana-tandle-8a3986294/) · [StyleAI Live Demo](https://styleai-3778.ai.studio) · [Email](mailto:tandlesanjana@gmail.com)
 
 </div>
 
 ---
 
-## Professional Summary
+## About
 
-Computer Science and Engineering undergraduate specialising in Data Science at MLR Institute of Technology and Management, with a CGPA of **8.92**. Hands-on academic project experience in data analysis, dashboard development, database management and AI-powered application development. Familiar with SQL, MySQL, Power BI, Tableau and Microsoft Excel, with foundational knowledge of Python and Java.
+Computer Science and Engineering (Data Science) undergraduate at MLR Institute of Technology and Management, Hyderabad. Interested in turning data into useful insights and building practical technology solutions.
 
-Currently building practical skills in data preparation, exploratory data analysis, visualisation and reporting.
+My project experience includes dashboard development with Power BI, database management with Python and MySQL, and an AI-powered fashion styling application.
 
-## Technical Skills
+Currently exploring opportunities in **Data Analytics, Business Intelligence, Data Science and Software Development**.
 
-| Area | Skills |
+## Technical skills
+
+| Focus area | Technologies and tools |
 |---|---|
-| Data & BI | SQL, MySQL, Power BI, Tableau, Microsoft Excel |
+| Data & Business Intelligence | SQL, MySQL, Power BI, Tableau, Microsoft Excel |
 | Programming | Python, Java |
-| Web Development | React, TypeScript, Vite |
-| Data Analysis | Data cleaning, Power Query, exploratory data analysis, KPI reporting |
+| Web development | React, TypeScript, Vite |
+| Analytics workflow | Data cleaning, Power Query, exploratory data analysis, KPI reporting |
 
-## Projects
+## Selected projects
 
-### StyleAI — AI-Powered Personal Fashion Stylist
-An interactive web application that uses generative AI to provide fashion and outfit styling suggestions.
+### [StyleAI — AI-powered personal fashion stylist](https://github.com/tandlesanjana/StyleAi)
+[Live application](https://styleai-3778.ai.studio)
 
-- Developed the application interface and styling experience.
-- Integrated the Google Gemini API for AI-powered features.
-- **Tech:** React, TypeScript, Vite, Tailwind CSS, Gemini API
+A web application for exploring outfit ideas and receiving AI-assisted fashion recommendations.
 
-[Live Demo](https://styleai-3778.ai.studio) · [GitHub Repository](https://github.com/tandlesanjana/StyleAi)
+- Integrated Google Gemini API for AI-powered styling features.
+- Built the application using React, TypeScript and Vite.
+- **Stack:** React · TypeScript · Vite · Tailwind CSS · Gemini API · Node.js · Express · SQLite
 
 ### Netflix Content Analysis Dashboard
-An interactive Power BI dashboard analysing **8,808 Netflix titles**, including 6,131 movies and 2,676 TV shows.
+An interactive Power BI dashboard analysing **8,808 Netflix titles** — 6,131 movies and 2,676 TV shows.
 
-- Created KPI cards to summarise catalogue information.
+- Built KPI cards to summarise catalogue information.
 - Used Power Query for data transformation.
 - Added filters for type, country, rating, release year and date added.
-- **Tech:** Power BI, Power Query
+- **Stack:** Power BI · Power Query
 
 ### LEGO Minifigures Data Management & Analysis System
-A database management and analysis project focused on organising and querying LEGO minifigure data.
+A data management and analysis project focused on organising and querying LEGO minifigure data.
 
 - Used Python and MySQL for data management and analysis.
-- **Tech:** Python, MySQL
+- **Stack:** Python · MySQL
 
 ### AI/ML-Enabled Adaptive Noise Cancellation for Defence Communication
-Team project developed for the India–Japan Hackathon 2026, focused on adaptive noise cancellation for defence communication.
+Team project developed as part of **Team Echo Shield** for the India–Japan Hackathon 2026.
 
 - Explored adaptive filtering approaches including LMS/NLMS.
-- Worked as part of Team Echo Shield.
 - **Recognition:** India–Japan Hackathon 2026 finalist.
 
 ## Education
 
 **MLR Institute of Technology and Management (MLRITM), Hyderabad**  
-B.Tech — Computer Science and Engineering (Data Science)  
-2023–2027 | **CGPA: 8.92/10**
+B.Tech, Computer Science and Engineering (Data Science) · 2023–2027  
+**CGPA: 8.92/10**
 
-## Certifications & Recognition
+## Certifications & recognition
 
 - India–Japan Hackathon 2026 — Finalist, Team Echo Shield
 - Deloitte Australia — Data Analytics Job Simulation (Forage)
@@ -80,8 +83,6 @@ B.Tech — Computer Science and Engineering (Data Science)
 
 <div align="center">
 
-Open to connecting with people working in data, analytics and technology.
-
-[GitHub Profile](https://github.com/tandlesanjana) · [StyleAI Project](https://styleai-3778.ai.studio)
+*Interested in data, thoughtful design and building useful technology.*
 
 </div>
