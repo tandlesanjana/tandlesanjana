@@ -1,98 +1,87 @@
-<!-- Profile README for Tandle Sanjana -->
+<!-- Tandle Sanjana | GitHub Profile -->
 
 <div align="center">
 
 # Tandle Sanjana
 
-### Data Science Student · Curious Builder · Creative Thinker
+**B.Tech CSE (Data Science) | MLRITM | Class of 2027**
 
-*Turning ideas, data, and a little creativity into meaningful projects.*
+Interested in **Data Analytics, Business Intelligence and AI-powered applications**
 
-[LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/tandlesanjana) · [StyleAI — Live App](https://styleai-3778.ai.studio)
+[GitHub](https://github.com/tandlesanjana) · [StyleAI Live Demo](https://styleai-3778.ai.studio)
 
 </div>
 
 ---
 
-## A little about me
+## Professional Summary
 
-Hey! I'm Sanjana, a Computer Science and Engineering student specialising in **Data Science** at **MLR Institute of Technology and Management (MLRITM), Hyderabad**.
+Computer Science and Engineering undergraduate specialising in Data Science at MLR Institute of Technology and Management, with a CGPA of **8.92**. Hands-on academic project experience in data analysis, dashboard development, database management and AI-powered application development. Familiar with SQL, MySQL, Power BI, Tableau and Microsoft Excel, with foundational knowledge of Python and Java.
 
-I enjoy exploring how technology can solve practical problems — from understanding data and building dashboards to experimenting with AI-powered applications. I like learning by building, improving things through iteration, and bringing a creative perspective to technical work.
+Currently building practical skills in data preparation, exploratory data analysis, visualisation and reporting.
 
-- 🎓 B.Tech CSE (Data Science), 2023–2027
-- 📊 Interested in data analytics, business intelligence and data-driven problem solving
-- 🧩 Currently strengthening my foundations in SQL, Python and data visualisation
-- 🎨 Outside tech: dance, music, design, photography and DIY projects
+## Technical Skills
 
-## What I work with
+| Area | Skills |
+|---|---|
+| Data & BI | SQL, MySQL, Power BI, Tableau, Microsoft Excel |
+| Programming | Python, Java |
+| Web Development | React, TypeScript, Vite |
+| Data Analysis | Data cleaning, Power Query, exploratory data analysis, KPI reporting |
 
-**Data & visualisation**  
-SQL · MySQL · Power BI · Tableau · Microsoft Excel
+## Projects
 
-**Programming & development**  
-Python · Java · React · TypeScript
+### StyleAI — AI-Powered Personal Fashion Stylist
+An interactive web application that uses generative AI to provide fashion and outfit styling suggestions.
 
-**Exploring**  
-Data cleaning · Exploratory Data Analysis · KPI reporting · AI-powered applications
+- Developed the application interface and styling experience.
+- Integrated the Google Gemini API for AI-powered features.
+- **Tech:** React, TypeScript, Vite, Tailwind CSS, Gemini API
 
-## Selected projects
+[Live Demo](https://styleai-3778.ai.studio) · [GitHub Repository](https://github.com/tandlesanjana/StyleAi)
 
-### ✦ StyleAI — Your Personal AI Stylist
+### Netflix Content Analysis Dashboard
+An interactive Power BI dashboard analysing **8,808 Netflix titles**, including 6,131 movies and 2,676 TV shows.
 
-An AI-powered fashion styling assistant that explores outfit ideas and personalised styling through an interactive web app.
+- Created KPI cards to summarise catalogue information.
+- Used Power Query for data transformation.
+- Added filters for type, country, rating, release year and date added.
+- **Tech:** Power BI, Power Query
 
-**Built with:** React, TypeScript, Vite, Tailwind CSS, Gemini API
+### LEGO Minifigures Data Management & Analysis System
+A database management and analysis project focused on organising and querying LEGO minifigure data.
 
-[Try the live app](https://styleai-3778.ai.studio) · [View source code](https://github.com/tandlesanjana/StyleAi)
+- Used Python and MySQL for data management and analysis.
+- **Tech:** Python, MySQL
 
-### ✦ Netflix Content Analysis Dashboard
+### AI/ML-Enabled Adaptive Noise Cancellation for Defence Communication
+Team project developed for the India–Japan Hackathon 2026, focused on adaptive noise cancellation for defence communication.
 
-An interactive Power BI dashboard exploring Netflix's catalogue, with **8,808 titles** analysed — 6,131 movies and 2,676 TV shows.
-
-**Built with:** Power BI · Power Query
-
-Highlights include KPI cards and filters for content type, country, rating, release year and date added.
-
-### ✦ LEGO Minifigures Data Management & Analysis System
-
-A database-focused project for managing and analysing LEGO minifigure data.
-
-**Built with:** Python · MySQL
-
-### ✦ AI/ML-Enabled Adaptive Noise Cancellation for Defence Communication
-
-A team project developed for the India–Japan Hackathon 2026, exploring adaptive noise cancellation for communication environments.
-
-**Explored:** LMS/NLMS · signal processing · acoustic-state estimation · audio quality evaluation
-
-*Team Echo Shield — India–Japan Hackathon 2026 finalist.*
+- Explored adaptive filtering approaches including LMS/NLMS.
+- Worked as part of Team Echo Shield.
+- **Recognition:** India–Japan Hackathon 2026 finalist.
 
 ## Education
 
-**MLR Institute of Technology and Management (MLRITM)** · Hyderabad  
-B.Tech, Computer Science and Engineering (Data Science)  
-2023–2027 · **CGPA: 8.92**
+**MLR Institute of Technology and Management (MLRITM), Hyderabad**  
+B.Tech — Computer Science and Engineering (Data Science)  
+2023–2027 | **CGPA: 8.92/10**
 
-## Highlights & certifications
+## Certifications & Recognition
 
-- **Finalist** — India–Japan Hackathon 2026
+- India–Japan Hackathon 2026 — Finalist, Team Echo Shield
 - Deloitte Australia — Data Analytics Job Simulation (Forage)
 - BCG — Digital Transformation Job Simulation (Forage)
 - Cisco — Data Analytics Essentials
 - Microsoft Excel — Coursera
 - Programming with Python
 
-## A few things that describe me
-
-Curious by nature. Creative in how I approach things. Organised (with occasional perfectionist tendencies). Always learning, building and figuring out what's next.
-
 ---
 
 <div align="center">
 
-**Thanks for stopping by!**
+Open to connecting with people working in data, analytics and technology.
 
-*Let's connect, collaborate, and keep learning.*
+[GitHub Profile](https://github.com/tandlesanjana) · [StyleAI Project](https://styleai-3778.ai.studio)
 
 </div>
