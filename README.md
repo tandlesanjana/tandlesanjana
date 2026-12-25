@@ -54,7 +54,7 @@ I enjoy working with data, creating dashboards, organising information and turni
 
 ## ✨ Featured projects
 
-### 📊 Netflix Content Analysis Dashboard
+### 📊 [Netflix Content Analysis Dashboard](https://github.com/tandlesanjana/Netflix-Content-Analysis)
 **Power BI · Power Query**
 
 An interactive dashboard exploring **8,808 Netflix titles** — 6,131 movies and 2,676 TV shows.
