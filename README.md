@@ -72,6 +72,16 @@ An AI-assisted fashion styling application that generates personalised outfit su
 - Built an interactive web experience with multiple style categories and user preferences.
 - [Explore the live application](https://styleai-3778.ai.studio).
 
+### 🌱 [AgriConnect Market — Agriculture Marketplace](https://github.com/tandlesanjana/AgriConnect-Market)
+**React · Tailwind CSS · Node.js · Express.js · MongoDB**
+
+A team-built MERN stack marketplace designed to connect farmers directly with buyers through online product listings and direct communication.
+
+- Includes farmer and buyer experiences, with farmer registration and login.
+- Supports product listing management, including adding and removing products with details such as price, quantity, category and location.
+- Provides marketplace search by product name or location, along with category filters.
+- **My contribution:** Participated in UI improvements for the application.
+
 ### 🧱 LEGO Minifigures Data Management & Analysis System
 **Python · MySQL**
 
