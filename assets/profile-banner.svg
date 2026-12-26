@@ -1,39 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="430" viewBox="0 0 1500 430">
 <defs>
-  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#F4F0E8"/>
-    <stop offset=".52" stop-color="#EAE7DE"/>
-    <stop offset="1" stop-color="#E3E7DF"/>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#10171D"/><stop offset=".55" stop-color="#17252B"/><stop offset="1" stop-color="#202D30"/>
   </linearGradient>
-  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#F8F5EE" stop-opacity=".12"/>
-    <stop offset=".5" stop-color="#FFFDF8" stop-opacity=".72"/>
-    <stop offset="1" stop-color="#F8F5EE" stop-opacity=".12"/>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#B98762" stop-opacity="0"/><stop offset=".5" stop-color="#B98762" stop-opacity=".18"/><stop offset="1" stop-color="#B98762" stop-opacity="0"/>
   </linearGradient>
-  <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse">
-    <circle cx="5" cy="8" r=".8" fill="#77796B" opacity=".13"/>
-    <circle cx="24" cy="27" r=".65" fill="#77796B" opacity=".1"/>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+    <path d="M42 0H0V42" fill="none" stroke="#9CB0A8" stroke-opacity=".07" stroke-width="1"/>
+    <circle cx="2" cy="2" r="1" fill="#C49A73" opacity=".24"/>
   </pattern>
-  <g id="branch" fill="none" stroke="#687B68" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 250C45 195 75 140 95 45"/>
-    <path d="M28 210C-8 205-27 181-27 153C4 151 25 173 28 210Z" fill="#9BAA92" fill-opacity=".28"/>
-    <path d="M48 173C83 166 101 140 96 111C67 115 49 137 48 173Z" fill="#9BAA92" fill-opacity=".24"/>
-    <path d="M65 128C31 118 18 91 28 66C55 75 69 96 65 128Z" fill="#9BAA92" fill-opacity=".24"/>
-    <path d="M80 87C108 77 119 53 109 30C86 38 75 58 80 87Z" fill="#9BAA92" fill-opacity=".24"/>
-  </g>
+  <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
 </defs>
-<rect width="1500" height="430" rx="28" fill="url(#paper)"/>
-<rect width="1500" height="430" rx="28" fill="url(#grain)"/>
-<rect x="280" y="48" width="940" height="334" rx="3" fill="url(#panel)"/>
-<path d="M0 0H260C215 105 205 255 270 430H0Z" fill="#DDE3D8" opacity=".55"/>
-<path d="M1500 0H1240C1285 105 1295 255 1230 430H1500Z" fill="#D9DFD6" opacity=".48"/>
-<g transform="translate(105 75) scale(1.05)"><use href="#branch"/></g>
-<g transform="translate(1390 105) scale(-1.02 1.02)"><use href="#branch"/></g>
-<path d="M390 112H1110" stroke="#A6AA9B" stroke-width="1" opacity=".7"/>
-<path d="M390 322H1110" stroke="#A6AA9B" stroke-width="1" opacity=".7"/>
-<text x="750" y="190" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="68" letter-spacing="1.2" fill="#35463B">Tandle Sanjana</text>
-<text x="750" y="240" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" letter-spacing="6" fill="#687B68">TECHNOLOGY  ·  LEARNING  ·  GROWTH</text>
-<text x="750" y="282" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="18" font-style="italic" fill="#77786D">Turning curiosity into thoughtful work.</text>
-<circle cx="370" cy="216" r="3" fill="#A58B6A"/>
-<circle cx="1130" cy="216" r="3" fill="#A58B6A"/>
+<rect width="1500" height="430" rx="22" fill="url(#bg)"/>
+<rect width="1500" height="430" rx="22" fill="url(#grid)"/>
+<ellipse cx="1160" cy="85" rx="260" ry="150" fill="#55766D" opacity=".16" filter="url(#soft)"/>
+<ellipse cx="420" cy="390" rx="320" ry="110" fill="#A87958" opacity=".11" filter="url(#soft)"/>
+<path d="M0 330C210 250 340 390 540 315S870 235 1060 315 1330 385 1500 280" fill="none" stroke="#8CA69A" stroke-opacity=".18" stroke-width="2"/>
+<path d="M0 355C210 275 340 415 540 340S870 260 1060 340 1330 410 1500 305" fill="none" stroke="#B98762" stroke-opacity=".22" stroke-width="1.5"/>
+<path d="M1010 0V430M1040 0V430" stroke="#9CB0A8" stroke-opacity=".06"/>
+<rect x="575" y="55" width="760" height="320" rx="18" fill="url(#glow)" opacity=".6"/>
+<g fill="none" stroke="#B98762" stroke-width="1.5" opacity=".65">
+  <circle cx="1270" cy="105" r="48"/><circle cx="1270" cy="105" r="70" stroke-dasharray="3 9"/>
+  <path d="M1270 22V42M1270 168V188M1187 105H1207M1333 105H1353"/>
+</g>
+<g fill="#C49A73">
+  <circle cx="1270" cy="105" r="3"/><circle cx="1135" cy="270" r="2.5"/><circle cx="1390" cy="235" r="2"/>
+  <circle cx="1090" cy="150" r="1.8"/><circle cx="1450" cy="85" r="2"/>
+</g>
+<g transform="translate(1120 275)" opacity=".8">
+  <path d="M0 34L38 0L76 34" fill="none" stroke="#78978B" stroke-width="2"/>
+  <path d="M18 34V16H58V34" fill="none" stroke="#78978B" stroke-width="2"/>
+  <path d="M30 34V24H46V34" fill="none" stroke="#B98762" stroke-width="2"/>
+</g>
+<text x="735" y="180" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="70" letter-spacing=".5" fill="#F0EAE0">Tandle Sanjana</text>
+<path d="M480 207H990" stroke="#B98762" stroke-width="1.4" opacity=".8"/>
+<text x="735" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" letter-spacing="5" fill="#A9BDB2">TECHNOLOGY  ·  LEARNING  ·  GROWTH</text>
+<text x="735" y="300" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="20" font-style="italic" fill="#C5A58B">Data Science  /  Analytics  /  Creative Problem-Solving</text>
+<text x="735" y="350" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="3" fill="#71877F">CURIOUS BY NATURE. THOUGHTFUL BY DESIGN.</text>
 </svg>
