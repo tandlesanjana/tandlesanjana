@@ -37,34 +37,58 @@ I enjoy working with data, creating dashboards, organising information and turni
 
 **Data analytics & visualisation**
 
-<img src="https://img.shields.io/badge/SQL-7896A8?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/MySQL-7896A8?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/Power%20BI-D9B95B?style=for-the-badge&logo=powerbi&logoColor=333333" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Tableau-718FA6?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-<img src="https://img.shields.io/badge/Excel-7D9B83?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
-<img src="https://img.shields.io/badge/Power%20Query-8EAA8B?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Power Query"/>
+<table>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/SQL-7896A8?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/><br/><sub>SQL</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/MySQL-7896A8?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/><br/><sub>MySQL</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Power%20BI-D9B95B?style=for-the-badge&logo=powerbi&logoColor=333333" alt="Power BI"/><br/><sub>Power BI</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Tableau-718FA6?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/><br/><sub>Tableau</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Excel-7D9B83?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/><br/><sub>Microsoft Excel</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Power%20Query-8EAA8B?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Power Query"/><br/><sub>Power Query</sub></td>
+</tr>
+</table>
 
 **Programming languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,c&perline=3" alt="Python, Java and C"/>
-
-Python · Java · C
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python"/><br/><sub>Python</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=java" width="48" alt="Java"/><br/><sub>Java</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=c" width="48" alt="C"/><br/><sub>C</sub></td>
+</tr>
+</table>
 
 **Web development & frameworks**
 
-<img src="https://skillicons.dev/icons?i=html,css,react,typescript,vite,tailwind,nodejs,express,mongodb,threejs&perline=5" alt="HTML, CSS, React, TypeScript, Vite, Tailwind CSS, Node.js, Express, MongoDB and Three.js"/>
-
-HTML · CSS · React · TypeScript · Vite · Tailwind CSS · Node.js · Express.js · MongoDB · Three.js
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML"/><br/><sub>HTML</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS"/><br/><sub>CSS</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React"/><br/><sub>React</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=typescript" width="48" alt="TypeScript"/><br/><sub>TypeScript</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=vite" width="48" alt="Vite"/><br/><sub>Vite</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS"/><br/><sub>Tailwind CSS</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js"/><br/><sub>Node.js</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=express" width="48" alt="Express.js"/><br/><sub>Express.js</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=mongodb" width="48" alt="MongoDB"/><br/><sub>MongoDB</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=threejs" width="48" alt="Three.js"/><br/><sub>Three.js</sub></td>
+</tr>
+</table>
 
 **Tools & platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Git, GitHub and Visual Studio Code"/>
-<img src="https://img.shields.io/badge/Gemini%20API-9B87B5?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
-
-Git · GitHub · Visual Studio Code · Gemini API
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"/><br/><sub>Git</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/><br/><sub>GitHub</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="Visual Studio Code"/><br/><sub>Visual Studio Code</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Gemini%20API-9B87B5?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/><br/><sub>Gemini API</sub></td>
+</tr>
+</table>
 
 </div>
-
 ---
 
 ## 🌸 Featured projects
