@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:DDD0FF,50:F8D9E3,100:CDEAF4&text=Tandle%20Sanjana&fontColor=493B60&fontSize=42&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20ANALYTICS%20%7C%20SOFTWARE&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Tandle Sanjana — Data Science, Analytics and Software" />
+<img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — playful pastel banner with creative motifs" />
 
 <a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA8DAA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=8066A8&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+improving." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=9B6A5D&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+improving." alt="Typing introduction" />
 
 **B.Tech CSE (Data Science) · MLRITM, Hyderabad · 2023–2027**  
 **CGPA: 8.92 / 10**
