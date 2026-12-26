@@ -1,16 +1,16 @@
 <!--
   GitHub Profile README | Tandle Sanjana
-  Theme: soft botanical • blush • sage • buttercream • lilac
+  Theme: midnight charcoal • deep teal • muted copper • warm ivory
 -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — soft botanical floral profile banner" />
+<img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — dark editorial tech-inspired profile banner" />
 
-<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7D9B83?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Connect"/></a>
-<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D98FA2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — Say hello"/></a>
+<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-668C83?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Connect"/></a>
+<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-C58A72?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — Say hello"/></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=987B83&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+growing." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=B8A08D&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+growing." alt="Typing introduction" />
 
 **B.Tech CSE (Data Science) · MLRITM, Hyderabad · 2023–2027**  
 **CGPA: 8.92 / 10**
@@ -27,7 +27,7 @@ I enjoy working with data, creating dashboards, organising information and turni
 
 - 📊 Interested in data analysis, dashboard development and business insights.
 - 💻 Building with SQL, Power BI, Excel, Python and web technologies.
-- 🤝 Class Representative and Cultural Club Lead.
+- 🤝 Class Representative and Cultural Club contributor.
 - 🎓 Open to entry-level opportunities and paid internships in analytics, BI and related technology roles.
 
 ## 🌼 Tech stack
@@ -38,12 +38,12 @@ I enjoy working with data, creating dashboards, organising information and turni
 
 <table>
 <tr>
-<td align="center"><img src="https://img.shields.io/badge/SQL-7896A8?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/><br/><sub>SQL</sub></td>
-<td align="center"><img src="https://img.shields.io/badge/MySQL-7896A8?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/><br/><sub>MySQL</sub></td>
-<td align="center"><img src="https://img.shields.io/badge/Power%20BI-D9B95B?style=for-the-badge&logo=powerbi&logoColor=333333" alt="Power BI"/><br/><sub>Power BI</sub></td>
-<td align="center"><img src="https://img.shields.io/badge/Tableau-718FA6?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/><br/><sub>Tableau</sub></td>
-<td align="center"><img src="https://img.shields.io/badge/Excel-7D9B83?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/><br/><sub>Microsoft Excel</sub></td>
-<td align="center"><img src="https://img.shields.io/badge/Power%20Query-8EAA8B?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Power Query"/><br/><sub>Power Query</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/SQL-6E879D?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/><br/><sub>SQL</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/MySQL-6E879D?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/><br/><sub>MySQL</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Power%20BI-C69B52?style=for-the-badge&logo=powerbi&logoColor=333333" alt="Power BI"/><br/><sub>Power BI</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Tableau-718A9F?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/><br/><sub>Tableau</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Excel-668C83?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/><br/><sub>Microsoft Excel</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Power%20Query-78978B?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Power Query"/><br/><sub>Power Query</sub></td>
 </tr>
 </table>
 
@@ -83,7 +83,7 @@ I enjoy working with data, creating dashboards, organising information and turni
 <td align="center"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"/><br/><sub>Git</sub></td>
 <td align="center"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/><br/><sub>GitHub</sub></td>
 <td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="Visual Studio Code"/><br/><sub>Visual Studio Code</sub></td>
-<td align="center"><img src="https://img.shields.io/badge/Gemini%20API-9B87B5?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/><br/><sub>Gemini API</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Gemini%20API-8F82A8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/><br/><sub>Gemini API</sub></td>
 </tr>
 </table>
 
@@ -170,7 +170,7 @@ A team project exploring adaptive noise cancellation for defence communication.
 - **India–Japan Hackathon 2026** — Finalist, Team Echo Shield.
 - **AINCAT** — All India Rank 1,560.
 - **Class Representative** — Represented the class and supported communication and coordination between students and faculty.
-- **Cultural Club Lead** — Contributed to cultural activities and helped coordinate club participation.
+- **Cultural Club contributor** — Contributed to cultural activities and helped coordinate club participation.
 
 ## 🎓 Education
 
@@ -188,9 +188,9 @@ A team project exploring adaptive noise cancellation for defence communication.
 
 I'm always happy to connect with people working in data, analytics and technology.
 
-<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-7D9B83?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Gmail-D98FA2?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-668C83?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Gmail-C58A72?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:F7DCE5,45:E7EEDC,100:E8DDF1" width="100%" alt="Soft botanical pastel footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:101820,45:1D3036,100:34413F" width="100%" alt="Dark charcoal and deep teal footer"/>
 
 </div>
