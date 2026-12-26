@@ -35,7 +35,27 @@ I enjoy working with data, creating dashboards, organising information and turni
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/tech-stack-vine.svg" width="100%" alt="Botanical tech stack with four large leaves containing Data and Analytics, Programming, Web Development, and Tools and Platforms skills"/>
+**Data analytics & visualisation**
+
+<img src="https://img.shields.io/badge/SQL-7896A8?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/MySQL-7896A8?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Power%20BI-D9B95B?style=for-the-badge&logo=powerbi&logoColor=333333" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Tableau-718FA6?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+<img src="https://img.shields.io/badge/Excel-7D9B83?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
+<img src="https://img.shields.io/badge/Power%20Query-8EAA8B?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Power Query"/>
+
+**Programming languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,c&perline=3" alt="Python, Java and C"/>
+
+**Web development & frameworks**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,typescript,vite,tailwind,nodejs,express,mongodb,threejs&perline=5" alt="HTML, CSS, React, TypeScript, Vite, Tailwind CSS, Node.js, Express, MongoDB and Three.js"/>
+
+**Tools & platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Git, GitHub and Visual Studio Code"/>
+<img src="https://img.shields.io/badge/Gemini%20API-9B87B5?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
 
 </div>
 
