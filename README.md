@@ -30,7 +30,7 @@ I enjoy working with data, creating dashboards, organising information and turni
 
 - 📊 Interested in data analysis, dashboard development and business insights.
 - 💻 Building with Python, SQL, Power BI and web technologies.
-- 🤝 Class Representative; contributor to the Cultural Club.
+- 🤝 Class Representative and Cultural Club Lead.
 - 🎓 Open to entry-level opportunities and paid internships in analytics, BI and related technology roles.
 
 ## 🧰 Tech stack
@@ -92,7 +92,7 @@ A data-driven application to manage and analyse LEGO Minifigures information.
 - Designed UML diagrams and followed software development and testing practices.
 
 ### 🎧 AI/ML-Enabled Adaptive Noise Cancellation for Defence Communication
-**Team Echo Shield · India–Japan Hackathon 2026**
+**Team Echo Shield**
 
 A team project exploring adaptive noise cancellation for defence communication.
 
@@ -108,7 +108,7 @@ A team project exploring adaptive noise cancellation for defence communication.
 | **Deloitte Australia** · Forage | Data Analytics Job Simulation — Tableau dashboard development and Excel-based data analysis. |
 | **BCG** · Forage | Digital Transformation Job Simulation. |
 
-## 🏅 Certifications & highlights
+## 📜 Certifications
 
 - **MePro Level 10** — Pearson
 - **Data Analytics Essentials** — Cisco
@@ -116,8 +116,13 @@ A team project exploring adaptive noise cancellation for defence communication.
 - **Programming with Python**
 - **Getting Started with Microsoft Excel** — Coursera
 - **C Programming** — Sanfoundry
-- **India–Japan Hackathon 2026** — Finalist, Team Echo Shield
-- **AINCAT** — All India Rank 1,560
+
+## 🏆 Achievements & leadership
+
+- **India–Japan Hackathon 2026** — Finalist, Team Echo Shield.
+- **AINCAT** — All India Rank 1,560.
+- **Class Representative** — Represented the class and supported communication and coordination between students and faculty.
+- **Cultural Club Lead** — Contributed to cultural activities and helped coordinate club participation.
 
 ## 🎓 Education
 
