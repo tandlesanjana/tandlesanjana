@@ -7,8 +7,8 @@
 
 <img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — soft botanical floral profile banner" />
 
-<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/linkedin-leaf.svg" width="40%" alt="LinkedIn — Connect inside a leaf"/></a>
-<a href="mailto:tandlesanjana@gmail.com"><img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/email-leaf.svg" width="40%" alt="Email — Say hello inside a leaf"/></a>
+<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7D9B83?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Connect"/></a>
+<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D98FA2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — Say hello"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=987B83&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+growing." alt="Typing introduction" />
 
