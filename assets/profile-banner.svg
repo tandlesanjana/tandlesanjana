@@ -1,69 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="430" viewBox="0 0 1500 430">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#FFF8ED"/>
-    <stop offset=".38" stop-color="#F8E1E8"/>
-    <stop offset=".72" stop-color="#E7EEDC"/>
-    <stop offset="1" stop-color="#EDE3F3"/>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F4F0E8"/>
+    <stop offset=".52" stop-color="#EAE7DE"/>
+    <stop offset="1" stop-color="#E3E7DF"/>
   </linearGradient>
-  <pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse">
-    <circle cx="4" cy="5" r="1.2" fill="#A78E83" opacity=".16"/>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#F8F5EE" stop-opacity=".12"/>
+    <stop offset=".5" stop-color="#FFFDF8" stop-opacity=".72"/>
+    <stop offset="1" stop-color="#F8F5EE" stop-opacity=".12"/>
+  </linearGradient>
+  <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="8" r=".8" fill="#77796B" opacity=".13"/>
+    <circle cx="24" cy="27" r=".65" fill="#77796B" opacity=".1"/>
   </pattern>
-  <g id="flower">
-    <g fill="#F4B9C8" stroke="#D895A8" stroke-width="2">
-      <ellipse cx="0" cy="-23" rx="11" ry="20"/>
-      <ellipse cx="0" cy="-23" rx="11" ry="20" transform="rotate(60)"/>
-      <ellipse cx="0" cy="-23" rx="11" ry="20" transform="rotate(120)"/>
-      <ellipse cx="0" cy="-23" rx="11" ry="20" transform="rotate(180)"/>
-      <ellipse cx="0" cy="-23" rx="11" ry="20" transform="rotate(240)"/>
-      <ellipse cx="0" cy="-23" rx="11" ry="20" transform="rotate(300)"/>
-    </g>
-    <circle r="9" fill="#E7BD69"/>
-  </g>
-  <g id="daisy">
-    <g fill="#FFFDF5" stroke="#D9CDBB" stroke-width="1.5">
-      <ellipse cx="0" cy="-18" rx="7" ry="14"/>
-      <ellipse cx="0" cy="-18" rx="7" ry="14" transform="rotate(45)"/>
-      <ellipse cx="0" cy="-18" rx="7" ry="14" transform="rotate(90)"/>
-      <ellipse cx="0" cy="-18" rx="7" ry="14" transform="rotate(135)"/>
-      <ellipse cx="0" cy="-18" rx="7" ry="14" transform="rotate(180)"/>
-      <ellipse cx="0" cy="-18" rx="7" ry="14" transform="rotate(225)"/>
-      <ellipse cx="0" cy="-18" rx="7" ry="14" transform="rotate(270)"/>
-      <ellipse cx="0" cy="-18" rx="7" ry="14" transform="rotate(315)"/>
-    </g>
-    <circle r="7" fill="#E8C875"/>
+  <g id="branch" fill="none" stroke="#687B68" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 250C45 195 75 140 95 45"/>
+    <path d="M28 210C-8 205-27 181-27 153C4 151 25 173 28 210Z" fill="#9BAA92" fill-opacity=".28"/>
+    <path d="M48 173C83 166 101 140 96 111C67 115 49 137 48 173Z" fill="#9BAA92" fill-opacity=".24"/>
+    <path d="M65 128C31 118 18 91 28 66C55 75 69 96 65 128Z" fill="#9BAA92" fill-opacity=".24"/>
+    <path d="M80 87C108 77 119 53 109 30C86 38 75 58 80 87Z" fill="#9BAA92" fill-opacity=".24"/>
   </g>
 </defs>
-<rect width="1500" height="430" rx="34" fill="url(#bg)"/>
-<rect width="1500" height="430" rx="34" fill="url(#grain)"/>
-<path d="M0 0h280c-45 90-30 170 35 230S360 355 285 430H0Z" fill="#E8EEDC" opacity=".78"/>
-<path d="M1500 0h-280c45 90 30 170-35 230s-45 125 30 200h285Z" fill="#E9DDF0" opacity=".78"/>
-<path d="M40 350C95 280 120 210 100 135M100 260c-42-8-60-35-58-62 34 1 57 23 58 62ZM100 220c40-15 55-44 47-69-32 9-49 33-47 69Z" fill="none" stroke="#8FA88C" stroke-width="5" stroke-linecap="round"/>
-<path d="M1460 90c-55 70-80 140-60 215M1400 180c42-8 60-35 58-62-34 1-57 23-58 62ZM1400 220c-40-15-55-44-47-69 32 9 49 33 47 69Z" fill="none" stroke="#8FA88C" stroke-width="5" stroke-linecap="round"/>
-<g transform="translate(120 105) scale(1.25)"><use href="#flower"/></g>
-<g transform="translate(225 350) scale(.85)"><use href="#daisy"/></g>
-<g transform="translate(1370 320) scale(1.2)"><use href="#flower"/></g>
-<g transform="translate(1300 95) scale(.9)"><use href="#daisy"/></g>
-<g transform="translate(350 72) scale(.55)"><use href="#flower"/></g>
-<g transform="translate(1160 365) scale(.55)"><use href="#daisy"/></g>
-<g fill="none" stroke="#9BAE91" stroke-width="3" stroke-linecap="round">
-  <path d="M300 320q45-55 80 0t80 0"/>
-  <path d="M1040 95q40 45 80 0t80 0"/>
-</g>
-<g fill="#A8B99A">
-  <ellipse cx="340" cy="292" rx="10" ry="21" transform="rotate(-42 340 292)"/>
-  <ellipse cx="420" cy="290" rx="10" ry="21" transform="rotate(42 420 290)"/>
-  <ellipse cx="1080" cy="120" rx="10" ry="21" transform="rotate(-42 1080 120)"/>
-  <ellipse cx="1160" cy="120" rx="10" ry="21" transform="rotate(42 1160 120)"/>
-</g>
-<text x="750" y="168" text-anchor="middle" font-family="Georgia,serif" font-size="70" font-weight="bold" fill="#51434A">Tandle Sanjana</text>
-<text x="750" y="222" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" letter-spacing="5" font-weight="bold" fill="#8B6E79">DATA • DESIGN • LITTLE DETAILS</text>
-<text x="750" y="272" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#6D625E">Curious mind · creative energy · always growing</text>
-<path d="M590 302h320" stroke="#C69BA6" stroke-width="2" opacity=".8"/>
-<g transform="translate(535 302) scale(.28)"><use href="#flower"/></g>
-<g transform="translate(965 302) scale(.28)"><use href="#flower"/></g>
-<g fill="#D69AAA">
-  <circle cx="470" cy="160" r="4"/><circle cx="1030" cy="160" r="4"/>
-  <circle cx="500" cy="270" r="3"/><circle cx="1000" cy="270" r="3"/>
-</g>
+<rect width="1500" height="430" rx="28" fill="url(#paper)"/>
+<rect width="1500" height="430" rx="28" fill="url(#grain)"/>
+<rect x="280" y="48" width="940" height="334" rx="3" fill="url(#panel)"/>
+<path d="M0 0H260C215 105 205 255 270 430H0Z" fill="#DDE3D8" opacity=".55"/>
+<path d="M1500 0H1240C1285 105 1295 255 1230 430H1500Z" fill="#D9DFD6" opacity=".48"/>
+<g transform="translate(105 75) scale(1.05)"><use href="#branch"/></g>
+<g transform="translate(1390 105) scale(-1.02 1.02)"><use href="#branch"/></g>
+<path d="M390 112H1110" stroke="#A6AA9B" stroke-width="1" opacity=".7"/>
+<path d="M390 322H1110" stroke="#A6AA9B" stroke-width="1" opacity=".7"/>
+<text x="750" y="190" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="68" letter-spacing="1.2" fill="#35463B">Tandle Sanjana</text>
+<text x="750" y="240" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" letter-spacing="6" fill="#687B68">TECHNOLOGY  ·  LEARNING  ·  GROWTH</text>
+<text x="750" y="282" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="18" font-style="italic" fill="#77786D">Turning curiosity into thoughtful work.</text>
+<circle cx="370" cy="216" r="3" fill="#A58B6A"/>
+<circle cx="1130" cy="216" r="3" fill="#A58B6A"/>
 </svg>
