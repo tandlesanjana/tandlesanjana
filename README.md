@@ -82,6 +82,16 @@ A team-built MERN stack marketplace designed to connect farmers directly with bu
 - Provides marketplace search by product name or location, along with category filters.
 - **My contribution:** Participated in UI improvements for the application.
 
+### 🏺 [Dholavira: City of Clues](https://github.com/tandlesanjana/Dholavira-City-of-Clues)
+**React · TypeScript · Three.js · Vite · Tailwind CSS**
+
+An interactive 3D archaeological exploration game inspired by the ancient Harappan city of Dholavira. Players explore the site, inspect archaeological features, collect evidence and solve learning-based missions.
+
+- Built a 3D exploration experience with third-person, isometric and drone camera perspectives, alongside a 2D survey-plan view.
+- Developed interactive investigation features including an Evidence Board, Field Notes and a Knowledge Archive.
+- Designed two missions focused on **restoring the water system** and understanding **Harappan bead-making craftsmanship**.
+- [Play the live experience](https://dholavira-city-of-clues.vercel.app/).
+
 ### 🧱 LEGO Minifigures Data Management & Analysis System
 **Python · MySQL**
 
