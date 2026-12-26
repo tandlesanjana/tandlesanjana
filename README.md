@@ -7,12 +7,9 @@
 
 <img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — soft botanical floral profile banner" />
 
-<img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/contact-vine.svg" width="100%" alt="A soft green climbing vine with leaves and flowers"/>
-
-<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7D9B83?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D98FA2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://styleai-3778.ai.studio"><img src="https://img.shields.io/badge/StyleAI-Live%20Demo-A88CB8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="StyleAI live demo"/></a>
-
+<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/linkedin-leaf.svg" width="29%" alt="LinkedIn — Connect inside a leaf"/></a>
+<a href="mailto:tandlesanjana@gmail.com"><img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/email-leaf.svg" width="29%" alt="Email — Say hello inside a leaf"/></a>
+<a href="https://styleai-3778.ai.studio"><img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/styleai-leaf.svg" width="29%" alt="StyleAI — Live demo inside a leaf"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=987B83&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+growing." alt="Typing introduction" />
 
