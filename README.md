@@ -48,14 +48,20 @@ I enjoy working with data, creating dashboards, organising information and turni
 
 <img src="https://skillicons.dev/icons?i=python,java,c&perline=3" alt="Python, Java and C"/>
 
+Python · Java · C
+
 **Web development & frameworks**
 
 <img src="https://skillicons.dev/icons?i=html,css,react,typescript,vite,tailwind,nodejs,express,mongodb,threejs&perline=5" alt="HTML, CSS, React, TypeScript, Vite, Tailwind CSS, Node.js, Express, MongoDB and Three.js"/>
+
+HTML · CSS · React · TypeScript · Vite · Tailwind CSS · Node.js · Express.js · MongoDB · Three.js
 
 **Tools & platforms**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Git, GitHub and Visual Studio Code"/>
 <img src="https://img.shields.io/badge/Gemini%20API-9B87B5?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+
+Git · GitHub · Visual Studio Code · Gemini API
 
 </div>
 
