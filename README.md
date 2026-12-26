@@ -1,19 +1,19 @@
 <!--
   GitHub Profile README | Tandle Sanjana
-  Palette: lavender • blush • powder blue • warm ivory
+  Theme: soft botanical • blush • sage • buttercream • lilac
 -->
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — playful pastel banner with creative motifs" />
+<img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — soft botanical floral profile banner" />
 
-<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA8DAA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://styleai-3778.ai.studio"><img src="https://img.shields.io/badge/StyleAI-Live%20Demo-8B78C6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="StyleAI live demo"/></a>
+<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7D9B83?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D98FA2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://styleai-3778.ai.studio"><img src="https://img.shields.io/badge/StyleAI-Live%20Demo-A88CB8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="StyleAI live demo"/></a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=9B6A5D&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+improving." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=987B83&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+growing." alt="Typing introduction" />
 
 **B.Tech CSE (Data Science) · MLRITM, Hyderabad · 2023–2027**  
 **CGPA: 8.92 / 10**
@@ -29,30 +29,41 @@ I'm a Computer Science and Engineering (Data Science) undergraduate interested i
 I enjoy working with data, creating dashboards, organising information and turning ideas into useful applications. My academic projects have given me hands-on exposure to data cleaning, SQL queries, database management, visualisation and AI-powered application development.
 
 - 📊 Interested in data analysis, dashboard development and business insights.
-- 💻 Building with Python, SQL, Power BI and web technologies.
+- 💻 Building with SQL, Power BI, Excel, Python and web technologies.
 - 🤝 Class Representative and Cultural Club Lead.
 - 🎓 Open to entry-level opportunities and paid internships in analytics, BI and related technology roles.
 
-## 🧰 Tech stack
+## 🌼 Tech stack
 
 <div align="center">
 
-**Data & visualisation**
+**Data analytics & visualisation**
 
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=222222" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Tableau-1F4E79?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
-<img src="https://img.shields.io/badge/Power%20Query-5B8C5A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Power Query"/>
+<img src="https://img.shields.io/badge/SQL-7896A8?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/MySQL-7896A8?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Power%20BI-D9B95B?style=for-the-badge&logo=powerbi&logoColor=333333" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Tableau-718FA6?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+<img src="https://img.shields.io/badge/Excel-7D9B83?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
+<img src="https://img.shields.io/badge/Power%20Query-8EAA8B?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Power Query"/>
 
-**Programming & development**
+**Programming languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,react,typescript,vite,git,github&perline=10" alt="Python, Java, C, HTML, CSS, React, TypeScript, Vite, Git and GitHub"/>
+<img src="https://skillicons.dev/icons?i=python,java,c&perline=3" alt="Python, Java and C"/>
+
+**Web development & frameworks**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,typescript,vite,tailwind,nodejs,express,mongodb,threejs&perline=5" alt="HTML, CSS, React, TypeScript, Vite, Tailwind CSS, Node.js, Express, MongoDB and Three.js"/>
+
+**Tools & platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&perline=3" alt="Git, GitHub and Visual Studio Code"/>
+<img src="https://img.shields.io/badge/Gemini%20API-9B87B5?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
 
 </div>
 
-## ✨ Featured projects
+---
+
+## 🌸 Featured projects
 
 ### 📊 [Netflix Content Analysis Dashboard](https://github.com/tandlesanjana/Netflix-Content-Analysis)
 **Power BI · Power Query**
@@ -146,13 +157,13 @@ A team project exploring adaptive noise cancellation for defence communication.
 
 <div align="center">
 
-### Let's connect 🌸
+### Let's connect 🌷
 
 I'm always happy to connect with people working in data, analytics and technology.
 
-<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-7D9B83?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Gmail-D98FA2?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:CDEAF4,50:F8D9E3,100:DDD0FF" width="100%" alt="Pastel footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:F7DCE5,45:E7EEDC,100:E8DDF1" width="100%" alt="Soft botanical pastel footer"/>
 
 </div>
