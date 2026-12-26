@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaf3"/><stop offset=".55" stop-color="#fbf1f1"/><stop offset="1" stop-color="#f0f4e9"/></linearGradient>
+ <linearGradient id="sage" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dce8d5"/><stop offset="1" stop-color="#a9c09e"/></linearGradient>
+ <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5dfe5"/><stop offset="1" stop-color="#d9a8b8"/></linearGradient>
+ <linearGradient id="lilac" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eee5f3"/><stop offset="1" stop-color="#c6b4d5"/></linearGradient>
+ <linearGradient id="butter" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7edcf"/><stop offset="1" stop-color="#dfc98d"/></linearGradient>
+</defs>
+<rect width="1100" height="570" rx="28" fill="url(#bg)"/>
+<!-- climbing stem -->
+<path d="M550 550 C510 455 600 395 548 310 S500 175 550 35" fill="none" stroke="#789477" stroke-width="8" stroke-linecap="round"/>
+<path d="M548 450 C430 415 390 350 330 280 M555 435 C680 410 720 350 790 285 M550 210 C430 180 390 130 330 80 M550 210 C680 180 720 130 790 80" fill="none" stroke="#789477" stroke-width="5" stroke-linecap="round"/>
+<!-- leaf cards -->
+<path d="M550 210 C455 115 250 65 72 118 C180 265 400 285 550 210Z" fill="url(#sage)" stroke="#789477" stroke-width="3"/>
+<path d="M550 210 C645 115 850 65 1028 118 C920 265 700 285 550 210Z" fill="url(#rose)" stroke="#bd8999" stroke-width="3"/>
+<path d="M550 450 C455 355 250 305 72 358 C180 505 400 525 550 450Z" fill="url(#lilac)" stroke="#a995ba" stroke-width="3"/>
+<path d="M550 450 C645 355 850 305 1028 358 C920 505 700 525 550 450Z" fill="url(#butter)" stroke="#c5ad70" stroke-width="3"/>
+<!-- central veins -->
+<g fill="none" stroke="#718b70" stroke-opacity=".55" stroke-width="2">
+<path d="M550 210 Q310 165 95 125 M550 210 Q780 165 1005 125 M550 450 Q310 405 95 365 M550 450 Q780 405 1005 365"/>
+</g>
+<!-- text in leaves -->
+<g text-anchor="middle" fill="#34483a">
+ <text x="310" y="150" font-family="Georgia,serif" font-size="27" font-weight="bold">Data &amp; Analytics</text>
+ <text x="310" y="184" font-family="Arial,sans-serif" font-size="20">SQL  ·  MySQL  ·  Power BI</text>
+ <text x="310" y="214" font-family="Arial,sans-serif" font-size="20">Tableau  ·  Excel  ·  Power Query</text>
+ <text x="790" y="150" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#62404b">Programming</text>
+ <text x="790" y="190" font-family="Arial,sans-serif" font-size="22" fill="#62404b">Python  ·  Java  ·  C</text>
+ <text x="310" y="390" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#554568">Web Development</text>
+ <text x="310" y="424" font-family="Arial,sans-serif" font-size="19" fill="#554568">HTML  ·  CSS  ·  React  ·  TypeScript</text>
+ <text x="310" y="454" font-family="Arial,sans-serif" font-size="19" fill="#554568">Vite  ·  Tailwind  ·  Node.js  ·  Express</text>
+ <text x="310" y="484" font-family="Arial,sans-serif" font-size="19" fill="#554568">MongoDB  ·  Three.js</text>
+ <text x="790" y="390" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#66552f">Tools &amp; Platforms</text>
+ <text x="790" y="432" font-family="Arial,sans-serif" font-size="21" fill="#66552f">Git  ·  GitHub  ·  VS Code</text>
+ <text x="790" y="463" font-family="Arial,sans-serif" font-size="21" fill="#66552f">Gemini API</text>
+</g>
+<!-- little blossoms -->
+<g transform="translate(550 305)" fill="#fffaf2" stroke="#d3a2ad" stroke-width="2">
+ <ellipse cy="-13" rx="7" ry="13"/><ellipse cy="13" rx="7" ry="13"/><ellipse cx="-13" rx="13" ry="7"/><ellipse cx="13" rx="13" ry="7"/><circle r="6" fill="#d7b46f"/>
+</g>
+<g fill="#d6a0ae"><circle cx="56" cy="290" r="5"/><circle cx="1042" cy="286" r="5"/><circle cx="90" cy="535" r="4"/><circle cx="1005" cy="45" r="4"/></g>
+</svg>
