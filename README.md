@@ -7,9 +7,8 @@
 
 <img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — soft botanical floral profile banner" />
 
-<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/linkedin-leaf.svg" width="29%" alt="LinkedIn — Connect inside a leaf"/></a>
-<a href="mailto:tandlesanjana@gmail.com"><img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/email-leaf.svg" width="29%" alt="Email — Say hello inside a leaf"/></a>
-<a href="https://styleai-3778.ai.studio"><img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/styleai-leaf.svg" width="29%" alt="StyleAI — Live demo inside a leaf"/></a>
+<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/linkedin-leaf.svg" width="40%" alt="LinkedIn — Connect inside a leaf"/></a>
+<a href="mailto:tandlesanjana@gmail.com"><img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/email-leaf.svg" width="40%" alt="Email — Say hello inside a leaf"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=987B83&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+growing." alt="Typing introduction" />
 
