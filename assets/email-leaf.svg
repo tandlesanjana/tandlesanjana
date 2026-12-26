@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="112" viewBox="0 0 300 112">
+ <path d="M12 56 C48 4 228 -7 286 56 C228 119 48 108 12 56Z" fill="#d99aaa" stroke="#718b70" stroke-width="2"/>
+ <path d="M22 56 Q150 55 278 56" fill="none" stroke="#fffaf2" stroke-opacity=".55" stroke-width="1.5"/>
+ <path d="M75 24 Q93 40 111 55 M190 57 Q210 73 228 88" fill="none" stroke="#fffaf2" stroke-opacity=".35" stroke-width="1.5"/>
+ <text x="150" y="49" text-anchor="middle" font-family="Georgia,serif" font-size="23" font-weight="bold" fill="#fffdf8">Email</text>
+ <text x="150" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="1" fill="#fffdf8">Say hello</text>
+ </svg>
