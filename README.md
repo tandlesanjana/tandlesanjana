@@ -172,8 +172,12 @@ A team SIH project exploring speech enhancement for noisy defence communication 
 | **Introduction to Snowflake** — DataCamp | Dec 2026 |
 | **MePro Level 10** — Pearson | Oct 2026 |
 | **Digital Edge 101** — NASSCOM | Nov 2026 |
+| **Data Analytics Essentials** — Cisco Networking Academy | Jun 2026 |
+| **Python Essentials 1** — Cisco Networking Academy | May 2026 |
+| **Apply AI: Analyze Customer Reviews** — Cisco Networking Academy | May 2026 |
+| **Introduction to Data Science** — Cisco Networking Academy | Sep 2025 |
+| **Networking Basics** — Cisco Networking Academy | Dec 2025 |
 | **CCNA: Introduction to Networks** — Cisco | Dec 2025 |
-| **Data Analytics Essentials** — Cisco | — |
 | **EF SET English Certificate** — C2 Proficiency (82/100) | Jul 2026 |
 | **Python 101 for Data Science** — IBM | Jan 2025 |
 | **Getting Started with Microsoft Excel** — Coursera | Mar 2025 |
