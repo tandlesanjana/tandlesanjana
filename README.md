@@ -167,17 +167,18 @@ A team SIH project exploring speech enhancement for noisy defence communication 
 
 **Data, technology & professional skills**
 
-| Certification | Year |
+| Certification | Month & year |
 |---|:---:|
-| **Introduction to Snowflake** — DataCamp | 2026 |
-| **CCNA: Introduction to Networks** — Cisco | 2025 |
+| **Introduction to Snowflake** — DataCamp | Dec 2026 |
+| **MePro Level 10** — Pearson | Oct 2026 |
+| **Digital Edge 101** — NASSCOM | Nov 2026 |
+| **CCNA: Introduction to Networks** — Cisco | Dec 2025 |
 | **Data Analytics Essentials** — Cisco | — |
-| **MePro Level 10** — Pearson | — |
 | **EF SET English Certificate** — C2 | — |
 | **Programming with Python** | — |
 | **Getting Started with Microsoft Excel** — Coursera | — |
 | **C Programming** — Sanfoundry | — |
-| **GenAI Forge Hackathon** — FutureSkills Prime (NASSCOM) · Participation certificate | 2026 |
+| **GenAI Forge Hackathon** — FutureSkills Prime (NASSCOM) · Participation certificate | Feb 2026 |
 
 **Quiz participation**
 
