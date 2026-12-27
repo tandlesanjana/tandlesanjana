@@ -112,7 +112,7 @@ A data-driven application to manage and analyse LEGO Minifigures information.
 - Worked on data cleaning, preprocessing and database organisation.
 - Designed UML diagrams and followed software development and testing practices.
 
-### 💻 Other projects
+### 💻 Software, web & team projects
 
 ### 👗 [StyleAI — AI-Powered Fashion Styling Advisor](https://github.com/tandlesanjana/StyleAi)
 **React · TypeScript · Gemini API · Vite**
@@ -169,15 +169,17 @@ A team SIH project exploring speech enhancement for noisy defence communication 
 
 | Certification | Issuing organisation | Month & year |
 |---|---|:---:|
+| **Java Basics** | HackerRank | Dec 2026 |
 | **Introduction to Snowflake** | DataCamp | Dec 2026 |
-| **MePro Level 10** | Pearson | Oct 2026 |
 | **Digital Edge 101** | NASSCOM | Nov 2026 |
+| **MePro Level 10** | Pearson | Oct 2026 |
+| **EF SET English Certificate — C2 Proficiency (82/100)** | EF SET | Jul 2026 |
 | **Data Analytics Essentials** | Cisco Networking Academy | Jun 2026 |
 | **Python Essentials 1** | Cisco Networking Academy | May 2026 |
 | **Apply AI: Analyze Customer Reviews** | Cisco Networking Academy | May 2026 |
-| **EF SET English Certificate — C2 Proficiency (82/100)** | EF SET | Jul 2026 |
-| **Python 101 for Data Science** | IBM | Jan 2025 |
+| **SQL Skill Test** | HackerRank | Aug 2025 |
 | **Getting Started with Microsoft Excel** | Coursera | Mar 2025 |
+| **Python 101 for Data Science** | IBM | Jan 2025 |
 
 **Quiz participation**
 
