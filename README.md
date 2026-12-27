@@ -64,13 +64,11 @@ I enjoy working with data, creating dashboards, organising information and turni
 <td align="center"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS"/><br/><sub>CSS</sub></td>
 <td align="center"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React"/><br/><sub>React</sub></td>
 <td align="center"><img src="https://skillicons.dev/icons?i=typescript" width="48" alt="TypeScript"/><br/><sub>TypeScript</sub></td>
-</tr>
-<tr>
 <td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js"/><br/><sub>Node.js</sub></td>
 </tr>
 </table>
 
-**Tools & platforms**
+**Tools, platforms & AI assistants**
 
 <table>
 <tr>
@@ -79,6 +77,8 @@ I enjoy working with data, creating dashboards, organising information and turni
 <td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="Visual Studio Code"/><br/><sub>Visual Studio Code</sub></td>
 <td align="center"><img src="https://img.shields.io/badge/Gemini%20API-8F82A8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/><br/><sub>Gemini API</sub></td>
 <td align="center"><img src="https://img.shields.io/badge/Antigravity-667085?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity"/><br/><sub>Antigravity</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Claude-8C7851?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/><br/><sub>Claude</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/ChatGPT-2F806F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/><br/><sub>ChatGPT</sub></td>
 </tr>
 </table>
 
