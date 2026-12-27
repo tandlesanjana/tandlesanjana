@@ -177,7 +177,7 @@ A team SIH project exploring speech enhancement for noisy defence communication 
 | **EF SET English Certificate** — C2 | — |
 | **Programming with Python** | — |
 | **Getting Started with Microsoft Excel** — Coursera | — |
-| **C Programming** — Sanfoundry | — |
+| **C Programming Certification Test** — Sanfoundry · Grade A (82%) | Feb 2025 |
 | **GenAI Forge Hackathon** — FutureSkills Prime (NASSCOM) · Participation certificate | Feb 2026 |
 
 **Quiz participation**
