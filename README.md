@@ -175,7 +175,7 @@ A team SIH project exploring speech enhancement for noisy defence communication 
 | **CCNA: Introduction to Networks** — Cisco | Dec 2025 |
 | **Data Analytics Essentials** — Cisco | — |
 | **EF SET English Certificate** — C2 | — |
-| **Programming with Python** | — |
+| **Python 101 for Data Science** — IBM | Jan 2025 |
 | **Getting Started with Microsoft Excel** — Coursera | — |
 | **C Programming Certification Test** — Sanfoundry · Grade A (82%) | Feb 2025 |
 | **GenAI Forge Hackathon** — FutureSkills Prime (NASSCOM) · Participation certificate | Feb 2026 |
