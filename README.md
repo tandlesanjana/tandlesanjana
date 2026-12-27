@@ -78,7 +78,7 @@ I enjoy working with data, creating dashboards, organising information and turni
 <td align="center"><img src="https://cdn.simpleicons.org/googlegemini" width="48" alt="Gemini API"/><br/><sub>Gemini API</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/google" width="48" alt="Google Antigravity"/><br/><sub>Antigravity</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/claude" width="48" alt="Claude"/><br/><sub>Claude</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/openai" width="48" alt="ChatGPT"/><br/><sub>ChatGPT</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=openai" width="48" alt="ChatGPT"/><br/><sub>ChatGPT</sub></td>
 </tr>
 </table>
 
