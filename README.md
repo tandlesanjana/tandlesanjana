@@ -159,8 +159,8 @@ A team SIH project exploring speech enhancement for noisy defence communication 
 | **Juniper Networks – Cloud & Automation Academy** · EduSkills | 10-week virtual internship covering networking fundamentals, protocols, cloud infrastructure and automation. |
 | **Java Full Stack Developer** · EduSkills / Ministry of Education | 10-week virtual internship focused on front-end and back-end development. |
 | **Deloitte Australia** · Forage | Data Analytics Job Simulation — Tableau dashboard development and Excel-based data analysis. |
-| **Tata** · Forage | Data Visualization: Empowering Business with Effective Insights — 2026. |
-| **JPMorgan Chase & Co.** · Forage | Quantitative Research Job Simulation — 2026. |
+| **Tata** · Forage | Data Visualization: Empowering Business with Effective Insights · Jul 2026. |
+| **JPMorgan Chase & Co.** · Forage | Quantitative Research Job Simulation · Jul 2026. |
 | **BCG** · Forage | Digital Transformation Job Simulation. |
 
 ## 📜 Certifications
