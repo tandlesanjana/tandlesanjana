@@ -8,7 +8,7 @@
 <img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — dark editorial tech-inspired profile banner" />
 
 <a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-668C83?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Connect"/></a>
-<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-C58A72?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — Say hello"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=tandlesanjana%40gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-C58A72?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — Say hello"/></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=B8A08D&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+growing." alt="Typing introduction" />
 
@@ -209,7 +209,7 @@ A team SIH project exploring speech enhancement for noisy defence communication 
 I'm always happy to connect with people working in data, analytics and technology.
 
 <a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-668C83?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:tandlesanjana@gmail.com"><img src="https://img.shields.io/badge/Gmail-C58A72?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=tandlesanjana%40gmail.com"><img src="https://img.shields.io/badge/Gmail-C58A72?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:101820,45:1D3036,100:34413F" width="100%" alt="Dark charcoal and deep teal footer"/>
 
