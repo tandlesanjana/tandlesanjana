@@ -139,13 +139,14 @@ A data-driven application to manage and analyse LEGO Minifigures information.
 - Worked on data cleaning, preprocessing and database organisation.
 - Designed UML diagrams and followed software development and testing practices.
 
-### 🎧 AI/ML-Enabled Adaptive Noise Cancellation for Defence Communication
-**Team Echo Shield**
+### 🛡️ [EchoShield AI — Adaptive Noise Cancellation for Defence Communication](https://github.com/tandlesanjana/EchoShield-AI)
+**Team Echo Shield · Python · DeepFilterNet · DSP · Adaptive Filtering**
 
-A team project exploring adaptive noise cancellation for defence communication.
+A team SIH project exploring speech enhancement for noisy defence communication environments.
 
-- Explored LMS/NLMS adaptive filtering approaches and signal-processing concepts.
-- **Recognition: India–Japan Hackathon 2026 finalist.**
+- The repository includes a DeepFilterNet-based enhancement pipeline, a three-class noise classifier, an impulse limiter and a sub-band NLMS adaptive-filter module.
+- AI/DSP fusion and reference-channel processing are present as partial prototype work; full application integration and hardware validation remain in progress.
+- **Recognition: India–Japan Hackathon 2026 finalist · SIH Problem ID: SIH26052.**
 
 ## 💼 Virtual internships & experience
 
