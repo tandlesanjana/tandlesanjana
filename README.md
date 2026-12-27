@@ -172,7 +172,8 @@ A team SIH project exploring speech enhancement for noisy defence communication 
 - **Programming with Python**
 - **Getting Started with Microsoft Excel** — Coursera
 - **C Programming** — Sanfoundry
-- **Generative AI for Hackathon** — Certificate
+- **GenAI Forge Hackathon** — FutureSkills Prime (NASSCOM) · February 27  
+  Participation certificate.
 
 **Job simulations**
 - **Data Visualization: Empowering Business with Effective Insights** — Tata · Forage · July 11, 2026
