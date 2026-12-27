@@ -164,25 +164,34 @@ A team SIH project exploring speech enhancement for noisy defence communication 
 ## 📜 Certifications
 
 **Data, technology & professional skills**
-- **Introduction to Snowflake** — DataCamp · December 23, 2026
-- **CCNA: Introduction to Networks** — Cisco · December 4, 2025
-- **Data Analytics Essentials** — Cisco
-- **MePro Level 10** — Pearson
-- **EF SET English Certificate** — C2
-- **Programming with Python**
-- **Getting Started with Microsoft Excel** — Coursera
-- **C Programming** — Sanfoundry
-- **GenAI Forge Hackathon** — FutureSkills Prime (NASSCOM) · February 27  
-  Participation certificate.
+
+| Certification | Year |
+|---|:---:|
+| **Introduction to Snowflake** — DataCamp | 2026 |
+| **CCNA: Introduction to Networks** — Cisco | 2025 |
+| **Data Analytics Essentials** — Cisco | — |
+| **MePro Level 10** — Pearson | — |
+| **EF SET English Certificate** — C2 | — |
+| **Programming with Python** | — |
+| **Getting Started with Microsoft Excel** — Coursera | — |
+| **C Programming** — Sanfoundry | — |
+| **GenAI Forge Hackathon** — FutureSkills Prime (NASSCOM) · Participation certificate | 2026 |
 
 **Job simulations**
-- **Data Visualization: Empowering Business with Effective Insights** — Tata · Forage · July 11, 2026
-- **Quantitative Research Job Simulation** — JPMorgan Chase & Co. · Forage · July 4, 2026
-- **Digital Transformation Job Simulation** — BCG · Forage
+
+| Programme | Year |
+|---|:---:|
+| **Data Visualization: Empowering Business with Effective Insights** — Tata · Forage | 2026 |
+| **Quantitative Research Job Simulation** — JPMorgan Chase & Co. · Forage | 2026 |
+| **Digital Transformation Job Simulation** — BCG · Forage | — |
 
 **Quiz participation**
-- **India's Biggest AI Quiz** — Unstop · July 19, 2026  
-  Participation certificate; the quiz brought together **525,000+ students** from **48,500+ institutions** worldwide.
+
+| Achievement | Year |
+|---|:---:|
+| **India's Biggest AI Quiz** — Unstop · Participation certificate | 2026 |
+
+*The quiz brought together **525,000+ students** from **48,500+ institutions** worldwide.*
 
 ## 🏆 Achievements & leadership
 
