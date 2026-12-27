@@ -75,10 +75,10 @@ I enjoy working with data, creating dashboards, organising information and turni
 <td align="center"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"/><br/><sub>Git</sub></td>
 <td align="center"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/><br/><sub>GitHub</sub></td>
 <td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="Visual Studio Code"/><br/><sub>Visual Studio Code</sub></td>
-<td align="center"><img src="https://img.shields.io/badge/Gemini%20API-8F82A8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/><br/><sub>Gemini API</sub></td>
-<td align="center"><img src="https://img.shields.io/badge/Antigravity-667085?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity"/><br/><sub>Antigravity</sub></td>
-<td align="center"><img src="https://img.shields.io/badge/Claude-8C7851?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/><br/><sub>Claude</sub></td>
-<td align="center"><img src="https://img.shields.io/badge/ChatGPT-2F806F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/><br/><sub>ChatGPT</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/googlegemini" width="48" alt="Gemini API"/><br/><sub>Gemini API</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/google" width="48" alt="Google Antigravity"/><br/><sub>Antigravity</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/claude" width="48" alt="Claude"/><br/><sub>Claude</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/openai" width="48" alt="ChatGPT"/><br/><sub>ChatGPT</sub></td>
 </tr>
 </table>
 
