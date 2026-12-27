@@ -92,6 +92,8 @@ I enjoy working with data, creating dashboards, organising information and turni
 
 ## 🌸 Featured projects
 
+### 📊 Analytics & data projects
+
 ### 📊 [Netflix Content Analysis Dashboard](https://github.com/tandlesanjana/Netflix-Content-Analysis)
 **Power BI · Power Query**
 
@@ -100,6 +102,17 @@ An interactive dashboard exploring **8,808 Netflix titles** — 6,131 movies and
 - Cleaned and transformed the dataset using Power Query.
 - Created five KPI cards and interactive filters for type, country, rating, release year and date added.
 - Focused on making catalogue information easier to explore.
+
+### 🧱 LEGO Minifigures Data Management & Analysis System
+**Python · MySQL**
+
+A data-driven application to manage and analyse LEGO Minifigures information.
+
+- Implemented CRUD operations and SQL-based data queries.
+- Worked on data cleaning, preprocessing and database organisation.
+- Designed UML diagrams and followed software development and testing practices.
+
+### 💻 Other projects
 
 ### 👗 [StyleAI — AI-Powered Fashion Styling Advisor](https://github.com/tandlesanjana/StyleAi)
 **React · TypeScript · Gemini API · Vite**
@@ -129,15 +142,6 @@ An interactive 3D archaeological exploration game inspired by the ancient Harapp
 - Developed interactive investigation features including an Evidence Board, Field Notes and a Knowledge Archive.
 - Designed two missions focused on **restoring the water system** and understanding **Harappan bead-making craftsmanship**.
 - [Play the live experience](https://dholavira-city-of-clues.vercel.app/).
-
-### 🧱 LEGO Minifigures Data Management & Analysis System
-**Python · MySQL**
-
-A data-driven application to manage and analyse LEGO Minifigures information.
-
-- Implemented CRUD operations and SQL-based data queries.
-- Worked on data cleaning, preprocessing and database organisation.
-- Designed UML diagrams and followed software development and testing practices.
 
 ### 🛡️ [EchoShield AI — Adaptive Noise Cancellation for Defence Communication](https://github.com/tandlesanjana/EchoShield-AI)
 **Team Echo Shield · Python · DeepFilterNet · DSP · Adaptive Filtering**
