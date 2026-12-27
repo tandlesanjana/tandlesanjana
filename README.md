@@ -163,12 +163,25 @@ A team SIH project exploring speech enhancement for noisy defence communication 
 
 ## 📜 Certifications
 
-- **MePro Level 10** — Pearson
+**Data, technology & professional skills**
+- **Introduction to Snowflake** — DataCamp · December 23, 2026
+- **CCNA: Introduction to Networks** — Cisco · December 4, 2025
 - **Data Analytics Essentials** — Cisco
+- **MePro Level 10** — Pearson
 - **EF SET English Certificate** — C2
 - **Programming with Python**
 - **Getting Started with Microsoft Excel** — Coursera
 - **C Programming** — Sanfoundry
+- **Generative AI for Hackathon** — Certificate
+
+**Job simulations**
+- **Data Visualization: Empowering Business with Effective Insights** — Tata · Forage · July 11, 2026
+- **Quantitative Research Job Simulation** — JPMorgan Chase & Co. · Forage · July 4, 2026
+- **Digital Transformation Job Simulation** — BCG · Forage
+
+**Quiz participation**
+- **India's Biggest AI Quiz** — Unstop · July 19, 2026  
+  Participation certificate; the quiz brought together **525,000+ students** from **48,500+ institutions** worldwide.
 
 ## 🏆 Achievements & leadership
 
