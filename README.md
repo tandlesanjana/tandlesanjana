@@ -5,12 +5,12 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — dark editorial technology banner" />
+<img src="https://raw.githubusercontent.com/tandlesanjana/tandlesanjana/main/assets/profile-banner.svg" width="100%" alt="Tandle Sanjana — dark editorial tech-inspired profile banner" />
 
-<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-668C83?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=tandlesanjana%40gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-C58A72?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-Connect-668C83?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Connect"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=tandlesanjana%40gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-C58A72?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — Say hello"/></a>
 
-### Data Analytics · Business Intelligence · Technology
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=900&color=B8A08D&center=true&vCenter=true&width=650&lines=Turning+data+into+clearer+insights.;Building+useful+things+with+technology.;Always+learning%2C+creating+and+growing." alt="Typing introduction" />
 
 **B.Tech CSE (Data Science) · MLRITM, Hyderabad · 2023–2027**  
 **CGPA: 8.92 / 10**
@@ -19,138 +19,194 @@
 
 ---
 
-## About
+## 🌷 About me
 
-I'm a Computer Science and Engineering (Data Science) undergraduate interested in turning data into meaningful insights and building practical technology solutions.
+I'm a Computer Science and Engineering (Data Science) undergraduate interested in **Data Analytics, Business Intelligence and building practical software**.
 
-My interests span **Data Analytics, Business Intelligence and software development**. I enjoy exploring datasets, developing interactive dashboards and creating applications that address real-world problems.
+I enjoy working with data, creating dashboards, organising information and turning ideas into useful applications. My academic projects have given me hands-on exposure to data cleaning, SQL queries, database management, visualisation and AI-powered application development.
 
-- Interested in data analysis, dashboard development and business insights.
-- Working with SQL, Power BI, Excel, Java and Python.
-- Class Representative with experience in student coordination and communication.
-- Open to paid internships and 2027 graduate opportunities in analytics and technology.
+- 📊 Interested in data analysis, dashboard development and business insights.
+- 💻 Building with SQL, Power BI, Excel, Python and web technologies.
+- 🤝 Class Representative and Cultural Club contributor.
+- 🎓 Open to entry-level opportunities and paid internships in analytics, BI and related technology roles.
 
-## Technical skills
+## 🌼 Tech stack
 
-| Area | Technologies |
-|---|---|
-| **Data analytics & BI** | SQL, MySQL, Power BI, Power Query, Tableau, Microsoft Excel |
-| **Programming** | Java, Python |
-| **Web development** | HTML, CSS, React, TypeScript |
-| **Tools & platforms** | Git, GitHub, Visual Studio Code |
-| **AI tools & APIs** | Gemini API, Google Antigravity, Claude, ChatGPT |
+<div align="center">
 
+**Data analytics & visualisation**
+
+<table>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/SQL-6E879D?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/><br/><sub>SQL</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/MySQL-6E879D?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/><br/><sub>MySQL</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Power%20BI-C69B52?style=for-the-badge&logo=powerbi&logoColor=333333" alt="Power BI"/><br/><sub>Power BI</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Tableau-718A9F?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/><br/><sub>Tableau</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Excel-668C83?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/><br/><sub>Microsoft Excel</sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Power%20Query-78978B?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Power Query"/><br/><sub>Power Query</sub></td>
+</tr>
+</table>
+
+**Programming languages**
+
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python"/><br/><sub>Python</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=java" width="48" alt="Java"/><br/><sub>Java</sub></td>
+</tr>
+</table>
+
+**Web development & frameworks**
+
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML"/><br/><sub>HTML</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS"/><br/><sub>CSS</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React"/><br/><sub>React</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=typescript" width="48" alt="TypeScript"/><br/><sub>TypeScript</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js"/><br/><sub>Node.js</sub></td>
+</tr>
+</table>
+
+**Tools, platforms & AI assistants**
+
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"/><br/><sub>Git</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/><br/><sub>GitHub</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="Visual Studio Code"/><br/><sub>Visual Studio Code</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/googlegemini" width="48" alt="Gemini API"/><br/><sub>Gemini API</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/google" width="48" alt="Google Antigravity"/><br/><sub>Antigravity</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/claude" width="48" alt="Claude"/><br/><sub>Claude</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/openai/000000" width="48" alt="OpenAI"/><br/><sub>OpenAI</sub></td>
+</tr>
+</table>
+
+</div>
 ---
 
-## Featured projects
+## 🌸 Featured projects
 
-### Analytics & data
+### 📊 Analytics & data projects
 
-#### [Netflix Content Analysis Dashboard](https://github.com/tandlesanjana/Netflix-Content-Analysis)
+### 📊 [Netflix Content Analysis Dashboard](https://github.com/tandlesanjana/Netflix-Content-Analysis)
 **Power BI · Power Query**
 
-An interactive dashboard for exploring Netflix catalogue data and understanding content distribution.
+An interactive dashboard exploring **8,808 Netflix titles** — 6,131 movies and 2,676 TV shows.
 
 - Cleaned and transformed the dataset using Power Query.
-- Built KPI cards and interactive filters for content type, country, rating, release year and date added.
-- Designed the dashboard to make catalogue trends easier to explore.
+- Created five KPI cards and interactive filters for type, country, rating, release year and date added.
+- Focused on making catalogue information easier to explore.
 
-#### LEGO Minifigures Data Management & Analysis System
+### 🧱 LEGO Minifigures Data Management & Analysis System
 **Python · MySQL**
 
-A data-driven application for managing and analysing LEGO Minifigures information.
+A data-driven application to manage and analyse LEGO Minifigures information.
 
 - Implemented CRUD operations and SQL-based data queries.
 - Worked on data cleaning, preprocessing and database organisation.
-- Created UML diagrams and followed software development and testing practices.
+- Designed UML diagrams and followed software development and testing practices.
 
-### Software & application development
+### 💻 Software & web projects
 
-#### [StyleAI — AI-Powered Fashion Styling Advisor](https://github.com/tandlesanjana/StyleAi)
+### 👗 [StyleAI — AI-Powered Fashion Styling Advisor](https://github.com/tandlesanjana/StyleAi)
 **React · TypeScript · Gemini API · Vite**
 
-An AI-assisted fashion styling application that helps users explore outfit ideas and personal style recommendations.
+An AI-assisted fashion styling application that generates personalised outfit suggestions.
 
-- Generates outfit suggestions based on style preferences, occasions and other selections.
-- Includes a photo stylist and skin-tone and colour-palette analysis features.
+- Integrated Gemini AI for styling recommendations.
+- Built an interactive web experience with multiple style categories and user preferences.
 - [Explore the live application](https://styleai-3778.ai.studio).
 
-#### [Dholavira: City of Clues](https://github.com/tandlesanjana/Dholavira-City-of-Clues)
-**React · TypeScript · Three.js · Vite**
+### 🌱 [AgriConnect Market — Agriculture Marketplace](https://github.com/tandlesanjana/AgriConnect-Market)
+**React · Tailwind CSS · Node.js · Express.js · MongoDB**
 
-An interactive archaeological exploration game inspired by the ancient Harappan city of Dholavira.
+A team-built MERN stack marketplace designed to connect farmers directly with buyers through online product listings and direct communication.
 
-- Features third-person, isometric and drone camera perspectives, alongside a 2D survey-plan view.
-- Includes an Evidence Board, Field Notes and a Knowledge Archive.
-- Features missions exploring the city's water system and Harappan bead-making craftsmanship.
+- Includes farmer and buyer experiences, with farmer registration and login.
+- Supports product listing management, including adding and removing products with details such as price, quantity, category and location.
+- Provides marketplace search by product name or location, along with category filters.
+- **My contribution:** Participated in UI improvements for the application.
+
+### 🏺 [Dholavira: City of Clues](https://github.com/tandlesanjana/Dholavira-City-of-Clues)
+**React · TypeScript · Three.js · Vite · Tailwind CSS**
+
+An interactive 3D archaeological exploration game inspired by the ancient Harappan city of Dholavira. Players explore the site, inspect archaeological features, collect evidence and solve learning-based missions.
+
+- Built a 3D exploration experience with third-person, isometric and drone camera perspectives, alongside a 2D survey-plan view.
+- Developed interactive investigation features including an Evidence Board, Field Notes and a Knowledge Archive.
+- Designed two missions focused on **restoring the water system** and understanding **Harappan bead-making craftsmanship**.
 - [Play the live experience](https://dholavira-city-of-clues.vercel.app/).
 
-#### [AgriConnect Market — Agriculture Marketplace](https://github.com/tandlesanjana/AgriConnect-Market)
-**MERN stack · React · Tailwind CSS · Node.js · Express.js · MongoDB**
+### 🛡️ [EchoShield AI — Adaptive Noise Cancellation for Defence Communication](https://github.com/tandlesanjana/EchoShield-AI)
+**Team Echo Shield · Python · DeepFilterNet · DSP · Adaptive Filtering**
 
-A team-built marketplace designed to connect farmers directly with buyers through online product listings and communication.
-
-- Supports farmer and buyer experiences, including registration and login.
-- Provides product listings with details such as price, quantity, category and location.
-- Includes marketplace search by product name or location and category filters.
-- **My contribution:** Participated in application testing, identifying workflow issues, suggesting UI improvements and team discussions.
-
-#### [EchoShield AI — Adaptive Noise Cancellation for Defence Communication](https://github.com/tandlesanjana/EchoShield-AI)
-**Team Echo Shield · Python · DeepFilterNet · Digital Signal Processing**
-
-A team project exploring speech enhancement for noisy defence communication environments.
+A team SIH project exploring speech enhancement for noisy defence communication environments.
 
 - The repository includes a DeepFilterNet-based enhancement pipeline, a three-class noise classifier, an impulse limiter and a sub-band NLMS adaptive-filter module.
-- AI/DSP fusion and reference-channel processing are partial prototype work; full application integration and hardware validation remain in progress.
-- **Recognition:** India–Japan Hackathon 2026 finalist · SIH Problem ID: SIH26052.
-- **Patent application filed.**
+- AI/DSP fusion and reference-channel processing are present as partial prototype work; full application integration and hardware validation remain in progress.
+- **Recognition: India–Japan Hackathon 2026 finalist · SIH Problem ID: SIH26052.**
 
----
-
-## Experience & virtual programmes
+## 💼 Virtual internships & experience
 
 | Programme | Focus |
 |---|---|
 | **Juniper Networks – Cloud & Automation Academy** · EduSkills | 10-week virtual internship covering networking fundamentals, protocols, cloud infrastructure and automation. |
 | **Java Full Stack Developer** · EduSkills / Ministry of Education | 10-week virtual internship focused on front-end and back-end development. |
-| **Deloitte Australia** · Forage | Data Analytics Job Simulation — Tableau dashboard development and Excel-based analysis. |
-| **Tata** · Forage | Data Visualization: Empowering Business with Effective Insights — Power BI business visualisation tasks. |
+| **Deloitte Australia** · Forage | Data Analytics Job Simulation — Tableau dashboard development and Excel-based data analysis. |
+| **Tata** · Forage | Data Visualization: Empowering Business with Effective Insights · Jul 2026. |
+| **JPMorgan Chase & Co.** · Forage | Quantitative Research Job Simulation · Jul 2026. |
+| **BCG** · Forage | Digital Transformation Job Simulation. |
 
-## Certifications
+## 📜 Certifications
 
-| Certification | Issuer | Date |
-|---|---|---|
+**Data, technology & professional skills**
+
+| Certification | Issuing organisation | Month & year |
+|---|---|:---:|
 | **Java Basics** | HackerRank | Dec 2026 |
 | **Introduction to Snowflake** | DataCamp | Dec 2026 |
+| **Digital Edge 101** | NASSCOM | Nov 2026 |
+| **MePro Level 10** | Pearson | Oct 2026 |
 | **EF SET English Certificate — C2 Proficiency (82/100)** | EF SET | Jul 2026 |
 | **Data Analytics Essentials** | Cisco Networking Academy | Jun 2026 |
-| **SQL Skill Test** | CodeChef | Aug 2025 |
+| **Python Essentials 1** | Cisco Networking Academy | May 2026 |
+| **Apply AI: Analyze Customer Reviews** | Cisco Networking Academy | May 2026 |
+| **SQL Skill Test** | HackerRank | Aug 2025 |
+| **Getting Started with Microsoft Excel** | Coursera | Mar 2025 |
 | **Python 101 for Data Science** | IBM | Jan 2025 |
 
-## Achievements & leadership
+**Quiz participation**
+
+| Achievement | Year |
+|---|:---:|
+| **India's Biggest AI Quiz** — Unstop · Participation certificate | 2026 |
+
+*The quiz brought together **525,000+ students** from **48,500+ institutions** worldwide.*
+
+## 🏆 Achievements & leadership
 
 - **India–Japan Hackathon 2026** — Finalist, Team Echo Shield.
-- **Patent application filed** for the EchoShield project.
-- **AINCAT** — All India Rank 1,560.
 - **GenAI Forge Hackathon** — Participation certificate, FutureSkills Prime (NASSCOM) · Feb 2026.
-- **Class Representative** — Supported communication and coordination between students and faculty.
-- **Cultural Club** — Contributed to cultural activities and club coordination.
+- **AINCAT** — All India Rank 1,560.
+- **Class Representative** — Represented the class and supported communication and coordination between students and faculty.
+- **Cultural Club contributor** — Contributed to cultural activities and helped coordinate club participation.
 
-## Education
+## 🎓 Education
 
 | Qualification | Institution | Result |
 |---|---|---:|
-| **B.Tech, CSE (Data Science) · 2023–2027** | MLR Institute of Technology and Management, Hyderabad | **8.92 CGPA** |
+| B.Tech, CSE (Data Science) · 2023–2027 | MLR Institute of Technology and Management, Hyderabad | **8.92 CGPA** |
 | Intermediate (MPC) · 2021–2023 | Sri Amogha Junior College, Hyderabad | **95.4%** |
-| SSC · 2020–2021 | Gautami Vidya Dhamam, Hyderabad | **10.0 CGPA** |
+| SSC · 2021 | Gautami Vidya Dhamam, Hyderabad | **10.0 CGPA** |
 
 ---
 
 <div align="center">
 
-### Let's connect
+### Let's connect 🌷
 
-I'm happy to connect with people working in data, analytics and technology.
+I'm always happy to connect with people working in data, analytics and technology.
 
 <a href="https://www.linkedin.com/in/sanjana-tandle-8a3986294/"><img src="https://img.shields.io/badge/LinkedIn-668C83?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tandlesanjana%40gmail.com"><img src="https://img.shields.io/badge/Gmail-C58A72?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
