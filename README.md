@@ -120,7 +120,7 @@ An AI-powered fashion styling application that helps users discover personalised
 - **Skin Tone & Colour Palette Analysis:** Analyses a portrait to suggest suitable colour palettes and jewellery tones based on the user's undertone.
 - **Saved Looks:** Allows users to save and revisit their favourite outfit combinations.
 - **Shopping Links:** Helps users explore links to recommended outfit pieces directly, making it easier to find and shop for a look.
-- [Explore the live application](https://styleai-3778.ai.studio).
+- [Watch the StyleAI demo](https://www.linkedin.com/feed/update/urn:li:activity:7545088403613323264/) · [Explore the live application](https://styleai-3778.ai.studio).
 
 ### 🌱 [AgriConnect Market — Agriculture Marketplace](https://github.com/tandlesanjana/AgriConnect-Market)
 **React · Tailwind CSS · Node.js · Express.js · MongoDB**
