@@ -112,10 +112,13 @@ A data-driven application to manage and analyse LEGO Minifigures information.
 ### 👗 [StyleAI — AI-Powered Fashion Styling Advisor](https://github.com/tandlesanjana/StyleAi)
 **React · TypeScript · Gemini API · Vite**
 
-An AI-assisted fashion styling application that generates personalised outfit suggestions.
+An AI-powered fashion styling application that helps users discover personalised outfits, explore their colour palettes and find pieces they can shop.
 
-- Integrated Gemini AI for styling recommendations.
-- Built an interactive web experience with multiple style categories and user preferences.
+- **AI Outfit Recommendations:** Generates personalised outfit ideas based on style preferences, occasion, season and preferred colours.
+- **Photo Stylist:** Lets users upload a clothing-item photo and receive outfit suggestions built around that piece.
+- **Skin Tone & Colour Palette Analysis:** Analyses a portrait to suggest suitable colour palettes and jewellery tones based on the user's undertone.
+- **Saved Looks:** Allows users to save and revisit their favourite outfit combinations.
+- **Shopping Links:** Helps users explore links to recommended outfit pieces directly, making it easier to find and shop for a look.
 - [Explore the live application](https://styleai-3778.ai.studio).
 
 ### 🌱 [AgriConnect Market — Agriculture Marketplace](https://github.com/tandlesanjana/AgriConnect-Market)
