@@ -97,6 +97,7 @@ An interactive dashboard exploring **8,808 Netflix titles** — 6,131 movies and
 - Cleaned and transformed the dataset using Power Query.
 - Created five KPI cards and interactive filters for type, country, rating, release year and date added.
 - Focused on making catalogue information easier to explore.
+- [Watch the dashboard demo](https://www.linkedin.com/feed/update/urn:li:activity:7489667466810363904/) · [Download the Power BI report (.pbix)](https://github.com/tandlesanjana/Netflix-Content-Analysis/raw/refs/heads/main/Netflix%20Content%20Analysis%20DashBoard.pbix).
 
 ### 🧱 LEGO Minifigures Data Management & Analysis System
 **Python · MySQL**
